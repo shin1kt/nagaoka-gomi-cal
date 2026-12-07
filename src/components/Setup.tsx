@@ -1,9 +1,9 @@
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import { useI18n } from '../i18n.ts';
 import type { AreasFile, DataIndex, TownEntry } from '../shared/types.ts';
-import { loadAreas, loadPostal } from '../lib/data.ts';
+import { loadAreas } from '../lib/data.ts';
 import { locateTown } from '../lib/geo.ts';
-import { asPostalCode, baseName, searchTowns } from '../lib/search.ts';
+import { baseName, searchTowns } from '../lib/search.ts';
 import { selectionKey, type Selection } from '../lib/storage.ts';
 import { BackIcon, CloseIcon, PinIcon, SearchIcon } from './icons.tsx';
 import { LangSwitch } from './LangSwitch.tsx';
@@ -27,18 +27,10 @@ export function Setup({ index, initial, onDone, onCancel }: Props) {
   const [picked, setPicked] = useState<Selection[]>(initial);
   const [message, setMessage] = useState<string | null>(null);
   const [locating, setLocating] = useState(false);
-  const [postalTowns, setPostalTowns] = useState<string[] | null>(null);
 
   useEffect(() => {
     loadAreas(index.fiscalYears[0]).then(setAreas, () => setMessage(t.areasLoadError));
   }, []);
-
-  const postal = asPostalCode(query);
-  useEffect(() => {
-    setPostalTowns(null);
-    if (!postal) return;
-    loadPostal().then((map) => setPostalTowns(map ? (map[postal] ?? []) : null));
-  }, [postal]);
 
   const calendarName = useMemo(
     () => Object.fromEntries((areas?.calendars ?? []).map((c) => [c.id, t.shortCalendarName(c.id, c.name)])),
@@ -48,18 +40,10 @@ export function Setup({ index, initial, onDone, onCancel }: Props) {
 
   const rows: Selection[] = useMemo(() => {
     if (!areas) return [];
-    if (postal) {
-      if (!postalTowns) return [];
-      const seen = new Set<string>();
-      return toRows(postalTowns.flatMap((name) => searchTowns(areas.towns, name))).filter((r) => {
-        const k = selectionKey(r);
-        return seen.has(k) ? false : (seen.add(k), true);
-      });
-    }
     if (query.trim()) return toRows(searchTowns(areas.towns, query));
     if (region) return toRows(areas.towns.filter((t) => t.region === region));
     return [];
-  }, [areas, query, region, postal, postalTowns]);
+  }, [areas, query, region]);
 
   const pickedKeys = new Set(picked.map(selectionKey));
   const toggle = (r: Selection) =>
@@ -75,13 +59,6 @@ export function Setup({ index, initial, onDone, onCancel }: Props) {
       setQuery(baseName(r.townName) || r.townName);
     } else setMessage(t.geo[r.reason]);
   };
-
-  const postalNote =
-    postal && areas && postalTowns === null
-      ? t.postalPending
-      : postal && postalTowns?.length === 0
-        ? t.postalNotFound
-        : null;
 
   return (
     <div class="setup">
@@ -149,9 +126,7 @@ export function Setup({ index, initial, onDone, onCancel }: Props) {
           </>
         )}
 
-        {postalNote && <p class="message" style={{ marginTop: 4 }}>{postalNote}</p>}
-
-        {(query.trim() || region) && !postalNote && (
+        {(query.trim() || region) && (
           <p class="note" style={{ margin: '14px 0 6px' }} role="status">
             {t.candidates(rows.length)}
           </p>
@@ -170,7 +145,7 @@ export function Setup({ index, initial, onDone, onCancel }: Props) {
             ))}
           </div>
         )}
-        {query.trim() && !postal && rows.length === 0 && areas && (
+        {query.trim() && rows.length === 0 && areas && (
           <p class="note">{t.notFound}</p>
         )}
         <p class="note" style={{ marginTop: 10 }}>{t.townNote}</p>

@@ -31,7 +31,6 @@ npm run data:update                 # 市サイトから取得して public/data
 - 形式変更（未知の品目列・未知の地域・HTML が返る等）は**エラーで停止**させ、壊れたデータを公開しない方針。
 - フロント（Vite + Preact）：`src/app.tsx` がハッシュ（`#/setup`, `#/export`）で 3 画面を切替。`src/lib/` に データ取得（`data.ts`、`document.baseURI` 相対で `data/` `ics/` を読む）・町名検索（`search.ts`）・位置情報（`geo.ts`、国土地理院逆ジオコーダ）・設定保存（`storage.ts`）。選択地域は localStorage に地区 ID で保存するため、**地区 ID（`nagaoka-1` 等）は変更しない**。
 - 多言語（ja / en）：画面の文言はすべて `src/i18n.ts` の辞書（`useI18n()` の `t`）から取る。ja に足したキーは en にも必須（型で強制）。品目の英語名は `categories.ts` の `en`、地域名の英語は `areaId.ts`。言語は 保存値 > ブラウザ言語 > 日本語。iCal は `public/ics/{id}.ics`（日本語）と `public/ics/en/{id}.ics`（英語）を生成。
-- 郵便番号検索は `public/data/postal.json`（郵便番号 → 町名配列）があれば動く。現状は未生成で「準備中」表示。
 - `src/shared/` はフロントとスクリプトで共有：品目定義（CSV 列名・キー・短縮名・色）は `categories.ts`、地区名 → ID の正規化は `areaId.ts`、JSON の型は `types.ts`。
 
 ## オープンデータの落とし穴（調査済み）
@@ -39,6 +38,6 @@ npm run data:update                 # 市サイトから取得して public/data
 - CSV の URL はページ相対 `https://www.city.nagaoka.niigata.jp/shisei/cate10/kankyo/file/19-XXu.csv`（`/shisei/opendata/...` ではない）。番号はハードコードせず公開ページ HTML から抽出する（`19-09` は欠番）。
 - カレンダー CSV（`u` 付き）は UTF-8・1 行 1 日・収集日は `○`。祝日振替は反映済み。日付は `2026/4/1` 形式。
 - 町内会対応表 `19-00.csv` は **CP932 のみ**。地区表記が `長岡-５`（全角数字・「地域」なし）で、カレンダー CSV の `長岡地域-1` と異なるため正規化が必要。町内会名に `１～５` のような丁目範囲があり、同一町内会が複数地区に属することもある。
-- 郵便番号は市データに含まれない（日本郵便の郵便番号データから長岡市分を抽出して使う）。
+- 郵便番号検索は**見送り**（市データに郵便番号がなく、日本郵便のデータも 2026-12 時点で取得できなかったため）。
 - 市のファイルは年度が変わっても同じファイル名で上書きされる。旧年度データはリポジトリ側で年度別に保持する。
 - ライセンスは CC BY。アプリと README に出典表示を必ず入れる。

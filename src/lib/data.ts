@@ -21,15 +21,6 @@ function fetchJson<T>(path: string): Promise<T> {
 export const loadIndex = () => fetchJson<DataIndex>('data/index.json');
 export const loadAreas = (fiscalYear: number) => fetchJson<AreasFile>(`data/${fiscalYear}/areas.json`);
 
-/** 郵便番号 → 町名。データが未整備の間は null */
-export async function loadPostal(): Promise<Record<string, string[]> | null> {
-  try {
-    return await fetchJson<Record<string, string[]>>('data/postal.json');
-  } catch {
-    return null;
-  }
-}
-
 export type Days = Record<string, CategoryKey[]>;
 
 /** 地区のカレンダーを全年度分まとめて読む（ある年度に存在しない地区は飛ばす） */

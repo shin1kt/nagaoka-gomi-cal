@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { addDays, fiscalYearOf, formatShort, monthGrid, shiftMonth } from '../src/shared/date.ts';
-import { asPostalCode, baseName, normalizeName, searchTowns } from '../src/lib/search.ts';
+import { baseName, normalizeName, searchTowns } from '../src/lib/search.ts';
 import { loadSettings, saveSettings } from '../src/lib/storage.ts';
 import type { AreasFile } from '../src/shared/types.ts';
 
@@ -41,12 +41,6 @@ describe('町名の正規化と検索', () => {
     expect(searchTowns(areas.towns, '長岡', 60).length).toBeLessThanOrEqual(60);
   });
   it('空なら空', () => expect(searchTowns(areas.towns, '  ')).toEqual([]));
-  it('郵便番号の判定', () => {
-    expect(asPostalCode('940-0083')).toBe('9400083');
-    expect(asPostalCode('〒９４０００８３')).toBe('9400083');
-    expect(asPostalCode('青木町')).toBeNull();
-    expect(asPostalCode('94000')).toBeNull();
-  });
 });
 
 describe('設定の保存', () => {

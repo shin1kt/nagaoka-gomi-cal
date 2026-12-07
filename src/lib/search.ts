@@ -61,9 +61,3 @@ export function searchTowns(towns: TownEntry[], query: string, limit = 60): Town
     .slice(0, limit)
     .map((h) => h.town);
 }
-
-/** 7 桁の郵便番号なら数字だけを返す */
-export function asPostalCode(query: string): string | null {
-  const m = query.normalize('NFKC').match(/^\s*〒?\s*(\d{3})\s*[-ー]?\s*(\d{4})\s*$/);
-  return m ? m[1] + m[2] : null;
-}
