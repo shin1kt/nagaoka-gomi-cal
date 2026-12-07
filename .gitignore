@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+.env.*
+.DS_Store
+# データ取得時の一時ファイル
+.cache/
+coverage/

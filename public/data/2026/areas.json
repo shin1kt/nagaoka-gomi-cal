@@ -1,0 +1,4202 @@
+{
+ "fiscalYear": 2026,
+ "calendars": [
+  {
+   "id": "kawaguchi-1",
+   "name": "川口地域-1",
+   "region": "川口"
+  },
+  {
+   "id": "kawaguchi-2",
+   "name": "川口地域-2",
+   "region": "川口"
+  },
+  {
+   "id": "koshiji-1",
+   "name": "越路地域-1",
+   "region": "越路"
+  },
+  {
+   "id": "koshiji-2",
+   "name": "越路地域-2",
+   "region": "越路"
+  },
+  {
+   "id": "koshiji-3",
+   "name": "越路地域-3",
+   "region": "越路"
+  },
+  {
+   "id": "mishima",
+   "name": "三島地域",
+   "region": "三島"
+  },
+  {
+   "id": "nagaoka-1",
+   "name": "長岡地域-1",
+   "region": "長岡"
+  },
+  {
+   "id": "nagaoka-2",
+   "name": "長岡地域-2",
+   "region": "長岡"
+  },
+  {
+   "id": "nagaoka-3",
+   "name": "長岡地域-3",
+   "region": "長岡"
+  },
+  {
+   "id": "nagaoka-4",
+   "name": "長岡地域-4",
+   "region": "長岡"
+  },
+  {
+   "id": "nagaoka-5",
+   "name": "長岡地域-5",
+   "region": "長岡"
+  },
+  {
+   "id": "nagaoka-6",
+   "name": "長岡地域-6",
+   "region": "長岡"
+  },
+  {
+   "id": "nagaoka-7",
+   "name": "長岡地域-7",
+   "region": "長岡"
+  },
+  {
+   "id": "nagaoka-8",
+   "name": "長岡地域-8",
+   "region": "長岡"
+  },
+  {
+   "id": "nakanoshima-1",
+   "name": "中之島地域-1",
+   "region": "中之島"
+  },
+  {
+   "id": "nakanoshima-2",
+   "name": "中之島地域-2",
+   "region": "中之島"
+  },
+  {
+   "id": "oguni",
+   "name": "小国地域",
+   "region": "小国"
+  },
+  {
+   "id": "teradomari-1",
+   "name": "寺泊地域-1",
+   "region": "寺泊"
+  },
+  {
+   "id": "teradomari-2",
+   "name": "寺泊地域-2",
+   "region": "寺泊"
+  },
+  {
+   "id": "teradomari-3",
+   "name": "寺泊地域-3",
+   "region": "寺泊"
+  },
+  {
+   "id": "teradomari-4",
+   "name": "寺泊地域-4",
+   "region": "寺泊"
+  },
+  {
+   "id": "tochio-1",
+   "name": "栃尾地域-1",
+   "region": "栃尾"
+  },
+  {
+   "id": "tochio-2",
+   "name": "栃尾地域-2",
+   "region": "栃尾"
+  },
+  {
+   "id": "tochio-3",
+   "name": "栃尾地域-3",
+   "region": "栃尾"
+  },
+  {
+   "id": "tochio-4",
+   "name": "栃尾地域-4",
+   "region": "栃尾"
+  },
+  {
+   "id": "washima-1",
+   "name": "和島地域-1",
+   "region": "和島"
+  },
+  {
+   "id": "washima-2",
+   "name": "和島地域-2",
+   "region": "和島"
+  },
+  {
+   "id": "yamakoshi",
+   "name": "山古志地域",
+   "region": "山古志"
+  },
+  {
+   "id": "yoita",
+   "name": "与板地域",
+   "region": "与板"
+  }
+ ],
+ "towns": [
+  {
+   "region": "長岡",
+   "town": "青木町",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "青島町",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "青葉台１～５",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "青山町",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "青山新町",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "曙１～３",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "曙１丁目マンションみつば",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "旭岡１・２",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "旭町１・２",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "麻生田町",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "愛宕１～３",
+   "calendarIds": ["nagaoka-3"]
+  },
+  {
+   "region": "長岡",
+   "town": "アニバーサリー",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "アーバンプレイス長岡",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "アバンウェル細貝",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "アーブル長岡",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "雨池町",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "新町１～３",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "アルファステイツ大手通",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "アルプス電気雄翔寮",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "アンジュ",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "石内１・２",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "石動町",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "石動南町",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "泉1・２",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "稲葉町、稲葉団地（パークタウン稲保は№長岡-6）",
+   "calendarIds": ["nagaoka-3"]
+  },
+  {
+   "region": "長岡",
+   "town": "稲保１～４（稲保町）",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "稲保南１～３",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "今井１～３（今井町）",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "ウエストアベニュー日越",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "ウエストアネックス３",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "上田町",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "梅田町",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "浦瀬町",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "エクセランコート千秋",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "エスティーヌミナミ",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "エヌケーファイン",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "王番田町",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "大荒戸町",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "大川原町",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "大島新町１～５",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "大島本町１～５",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "大積町１～３",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "大積折渡町",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "大積熊上町",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "大積善間町",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "大積千本町",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "大積高鳥町",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "大積田代町",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "大積灰下町",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "大積三島谷町",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "大手通１・２（大手通北側）",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "大手通１・２（大手通南側）",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "大手通一丁目メゾン大手町内会",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "大町１～３",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "大宮町",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "大山１～３",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "沖田１",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "沖田２・３",
+   "calendarIds": ["nagaoka-3"]
+  },
+  {
+   "region": "長岡",
+   "town": "荻野１・２、荻野町",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "乙吉町",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "表町１",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "表町２～４",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "親沢町",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "御山町",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "柿町",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "柏町１・２",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "春日１・２",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "片田町",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "学校町１～３",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "加津保町、加津保団地",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "桂町",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "要町１～３",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "金房１～３",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "釜沢町",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "上富岡１・２、上富岡町",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "上中島１～４",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "上野町",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "上除町西１・２",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "上除町",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "上除町上ノ原",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "上除町北原",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "上除町北松が丘",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "上除町日越新町",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "上前島町（上前島１～３、前川東ドリームタウン）",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "上柳町",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "亀貝町",
+   "calendarIds": ["nagaoka-3"]
+  },
+  {
+   "region": "長岡",
+   "town": "亀崎町",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "川崎１～６",
+   "calendarIds": ["nagaoka-3"]
+  },
+  {
+   "region": "長岡",
+   "town": "川崎南",
+   "calendarIds": ["nagaoka-3"]
+  },
+  {
+   "region": "長岡",
+   "town": "川崎町（平柳）",
+   "calendarIds": ["nagaoka-3"]
+  },
+  {
+   "region": "長岡",
+   "town": "河根川町",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "川袋町",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "川辺町",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "神田町１～３",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "関東町",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "雁島町",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "喜多町（ララコート喜多町）",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "北園町",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "北中島１",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "北山１",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "北山２（西津町は№長岡-８）",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "北山３（七日町は№長岡-８）",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "北山４",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "希望が丘１～４",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "希望が丘南５・６",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "共同組（稽古町）",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "技術科学大学宿舎（学生・職員）",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "草生津１～３",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "雲出町",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "雲出工業団地自治協議会",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "グランメゾン学校町",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "グリーンシャリオ",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "クロスタウン旭岡",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "黒津町",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "ケアハウスけやきの杜",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "ケアハウス福戸",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "ケアハウス桃李",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "稽古町、稽古町団地",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "今朝白１（東口通北側）",
+   "calendarIds": ["nagaoka-3"]
+  },
+  {
+   "region": "長岡",
+   "town": "今朝白１（東口通南側）",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "今朝白２･３",
+   "calendarIds": ["nagaoka-3"]
+  },
+  {
+   "region": "長岡",
+   "town": "下条町",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "江陽１・２（江陽町）",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "古正寺町、古正寺１～３",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "小曽根町",
+   "calendarIds": ["nagaoka-3"]
+  },
+  {
+   "region": "長岡",
+   "town": "琴平１～３",
+   "calendarIds": ["nagaoka-3"]
+  },
+  {
+   "region": "長岡",
+   "town": "寿１～３",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "五反田町",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "呉服町１・２",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "サーパス学校町レジデンス",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "サーパス古正寺",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "サーパスシティ今朝白壱番館～参番館",
+   "calendarIds": ["nagaoka-3"]
+  },
+  {
+   "region": "長岡",
+   "town": "サーパスシティ長岡駅東口通り",
+   "calendarIds": ["nagaoka-3"]
+  },
+  {
+   "region": "長岡",
+   "town": "サーパス干場",
+   "calendarIds": ["nagaoka-3"]
+  },
+  {
+   "region": "長岡",
+   "town": "サーパス福住",
+   "calendarIds": ["nagaoka-3"]
+  },
+  {
+   "region": "長岡",
+   "town": "サーパス南町グランテラス",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "才津東町（才津町）",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "才津西町（才津町）",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "才津南町（才津町）",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "幸町１～３",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "蔵王１～３",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "蔵王（川前）",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "蔵王団地",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "堺町（ララコート喜多町はNo.長岡-８）",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "坂之上町１",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "坂之上町２・３",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "鷺巣町",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "桜木町",
+   "calendarIds": ["nagaoka-3"]
+  },
+  {
+   "region": "長岡",
+   "town": "左近１～３、左近町",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "笹崎１～３",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "サニーハイツ１（宮内町)",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "サニーフラット宮関",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "沢田１～３",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "さわやか苑長岡藤沢",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "三之宮町",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "三俵野町",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "三和１～３、三和町",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "サンエイトハイツ",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "サンコーポラス青葉台自治会",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "サンハイツＡＯＫＩ",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "サンハイツ長岡（長町１）",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "地蔵１・２（地蔵町）",
+   "calendarIds": ["nagaoka-3"]
+  },
+  {
+   "region": "長岡",
+   "town": "七軒町",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "信濃１・２",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "寺宝町",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "下々条１～４、下々条町",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "下柳１～３（下柳町）",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "下山１～６、下山町",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "十二潟町",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "城岡１～３",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "成願寺町、（杉本）",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "上条町",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "城内町１",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "城内町２・３",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "城南団地",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "定明町",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "昭和１・２（昭和町）昭和団地",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "四郎丸１～４",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "白鳥町",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "新開町",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "新組町",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "新昭和町",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "神明町",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "新陽１・２",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "新和町（西津･喜多町･三ツ郷屋の一部)",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "水道町１～５",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "末広１～３",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "住吉１～３",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "李崎町",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "栖吉町、（前山）、（美原町）",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "スワニーコーポラス（宮栄３）",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "西陵町",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "関原町1～3･5、関原南1～5・西・東町",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "セジュールG",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "摂田屋１～５",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "摂田屋町（西摂田屋町）",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "芹川町",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "千歳１～３、千歳団地自治会",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "千秋１～４",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "千手１～３",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "ダイアパレス大手大橋",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "ダイアパレス表町（表町３）",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "ダイアパレス中島",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "ダイアパレス明治公園",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "大黒町",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "台町１",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "台町２（東口通南側）",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "台町２（東口通北側）",
+   "calendarIds": ["nagaoka-3"]
+  },
+  {
+   "region": "長岡",
+   "town": "タウンハウス中島（中島６）",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "高島町",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "高瀬町",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "高寺町",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "高頭町",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "高野町",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "高畑町（城南団地、クロスタウン旭岡は№長岡-２）",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "高町１～４",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "高見１・２、高見団地",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "高見町",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "宝１～５",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "滝谷町",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "竹之高地町",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "竹町",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "千代栄町",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "中越地協",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "堤ヶ丘",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "堤町",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "鶴ヶ丘（乙吉）",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "鉄工町１・２",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "寺島町",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "天神町",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "土合１～５",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "土合京田町",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "土合町（悠TOWN花園南）",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "十日町",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "常盤町",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "殿町１～３",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "富島町",
+   "calendarIds": ["nagaoka-3"]
+  },
+  {
+   "region": "長岡",
+   "town": "豊田町",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "豊詰町",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "長岡工業導入団地自治協議会",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "長岡法務合同庁舎検察庁（法務局合同宿舎）",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "長岡保養園",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "ながおか町口御門",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "中潟町",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "長倉１～４、長倉南町",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "長倉西町",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "中沢１～４（悠久町3丁目の町内会はNo.長岡-６）",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "中沢町（ひまわり寮は№長岡-３）",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "中島１～７、中島団地",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "中瀬１・２（中瀬町）",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "永田１～５、永田町",
+   "calendarIds": ["nagaoka-3"]
+  },
+  {
+   "region": "長岡",
+   "town": "長町１・２",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "中貫町１～３",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "長峰町",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "七日町",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "成沢町",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "南陽１・２",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "新潟少年学院（御山町）",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "新保１～６、新保町",
+   "calendarIds": ["nagaoka-3"]
+  },
+  {
+   "region": "長岡",
+   "town": "濁沢町",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "西新町１・２",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "西片貝町",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "西神田町１・２（西神田町）",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "錦１～３",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "西蔵王１～３",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "西摂田屋町",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "西千手１～３",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "西津町、西津団地、西津雇用促進住宅",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "西宮内１・２、西宮内２丁目コスモス会",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "日赤町１～３",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "パークタウン稲保（稲葉町）",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "ハーモニーコート（四郎丸４）",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "ハイタウン宮内Ｃ・Ｄ",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "蓮潟１～５、蓮潟町",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "鉢伏町（悠TOWN花園南は長岡-2）",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "パティイーストA・B・C・D",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "花井町",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "花園１～３",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "花園東１・２",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "花園南（花園南１・２）",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "原町１・２",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "東大町",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "東片貝町",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "東神田１～３",
+   "calendarIds": ["nagaoka-3"]
+  },
+  {
+   "region": "長岡",
+   "town": "東新町１～３",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "東蔵王１・２",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "東蔵王３",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "東栄１～３",
+   "calendarIds": ["nagaoka-3"]
+  },
+  {
+   "region": "長岡",
+   "town": "東坂之上町１",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "東坂之上町２・３",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "東高見１・２",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "東宮内町",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "日越台（上除）",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "百束町",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "平柳（川崎）",
+   "calendarIds": ["nagaoka-3"]
+  },
+  {
+   "region": "長岡",
+   "town": "ヒルズ.K",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "ピアハイム大島",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "ファーストウィル１・２",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "深沢町",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "福井町",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "福島町",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "福住１～３",
+   "calendarIds": ["nagaoka-3"]
+  },
+  {
+   "region": "長岡",
+   "town": "福戸町",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "福道町",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "福山町",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "袋町１～３",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "藤沢１・２（藤沢町）",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "藤橋１・２（藤橋町）",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "船江町",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "フレグランス宮内",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "プレステージ笹崎",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "プレステージ宮栄（宮栄３）",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "プレミスト大手通",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "文治町",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "平島１～３",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "平島町",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "平成町",
+   "calendarIds": ["nagaoka-3"]
+  },
+  {
+   "region": "長岡",
+   "town": "ホーユウコンフォルト長岡",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "宝地町",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "北陽１・２",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "干場１・２",
+   "calendarIds": ["nagaoka-3"]
+  },
+  {
+   "region": "長岡",
+   "town": "ホポロ柏町",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "堀金１～３",
+   "calendarIds": ["nagaoka-3"]
+  },
+  {
+   "region": "長岡",
+   "town": "堀金町",
+   "calendarIds": ["nagaoka-3"]
+  },
+  {
+   "region": "長岡",
+   "town": "本町１～３",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "品の木（脇川新田川東）",
+   "calendarIds": ["nakanoshima-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "前川東ドリームタウン（上前島町）",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "前島町",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "前田１～３",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "曲新町１～３",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "曲新町（曲方）",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "槇下町",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "巻島１・２（巻島町）",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "槇山町",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "増沢町",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "町田町",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "松葉１・２、松葉団地",
+   "calendarIds": ["nagaoka-4"]
+  },
+  {
+   "region": "長岡",
+   "town": "みくにマンション",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "美沢1～4",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "水穴町、水穴（団地）",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "水梨町、水梨東町",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "美園１・２",
+   "calendarIds": ["nagaoka-3"]
+  },
+  {
+   "region": "長岡",
+   "town": "三ツ郷屋１・２、三ツ郷屋町",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "緑町１～３",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "南新保町",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "南七日町",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "南町１～３",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "宮内１～４、宮内仲子",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "宮内５～８、宮内町",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "宮栄１～３",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "宮下町",
+   "calendarIds": ["nagaoka-3"]
+  },
+  {
+   "region": "長岡",
+   "town": "宮路町",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "宮関１～４、宮関町",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "宮原１～３",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "宮本東方町",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "宮本堀之内町",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "宮本町１～４",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "妙見町",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "六日市町",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "村松町",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "柳原町",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "山田１～３",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "悠久町１～４、悠久町",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "悠TOWN花園南",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "豊１・２",
+   "calendarIds": ["nagaoka-3"]
+  },
+  {
+   "region": "長岡",
+   "town": "弓町１・２",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "陽光台１～５",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "横枕町",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "四ツ屋町",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "蓬平町",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "ライオンズガーデン長岡（学校町）",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "ライオンズマンション長岡（南町１）",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "ライトハイツ和",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "ララコート喜多町",
+   "calendarIds": ["nagaoka-8"]
+  },
+  {
+   "region": "長岡",
+   "town": "レーベン長岡寺島町",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "レーベン長岡NACREOUS（古正寺１）",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "レーベン長岡南町LEXIS、THE CLASS",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "レジデンスK２（千歳１）",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "レクセル長岡",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "長岡",
+   "town": "ロイヤルタウン２",
+   "calendarIds": ["nagaoka-2"]
+  },
+  {
+   "region": "長岡",
+   "town": "若草町１～３",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "若草中貫町",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "脇川新田町（川西）",
+   "calendarIds": ["nagaoka-7"]
+  },
+  {
+   "region": "長岡",
+   "town": "渡沢町",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "長岡",
+   "town": "渡場町",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "渡場・堤町",
+   "calendarIds": ["nagaoka-6"]
+  },
+  {
+   "region": "長岡",
+   "town": "渡里町",
+   "calendarIds": ["nagaoka-1"]
+  },
+  {
+   "region": "中之島",
+   "town": "赤小沼",
+   "calendarIds": ["nakanoshima-2"]
+  },
+  {
+   "region": "中之島",
+   "town": "池之島",
+   "calendarIds": ["nakanoshima-1"]
+  },
+  {
+   "region": "中之島",
+   "town": "稲島",
+   "calendarIds": ["nakanoshima-2"]
+  },
+  {
+   "region": "中之島",
+   "town": "上沼新田",
+   "calendarIds": ["nakanoshima-2"]
+  },
+  {
+   "region": "中之島",
+   "town": "大口",
+   "calendarIds": ["nakanoshima-1"]
+  },
+  {
+   "region": "中之島",
+   "town": "大沼新田",
+   "calendarIds": ["nakanoshima-2"]
+  },
+  {
+   "region": "中之島",
+   "town": "大曲戸",
+   "calendarIds": ["nakanoshima-1"]
+  },
+  {
+   "region": "中之島",
+   "town": "押切思川",
+   "calendarIds": ["nakanoshima-1"]
+  },
+  {
+   "region": "中之島",
+   "town": "押切駅前",
+   "calendarIds": ["nakanoshima-1"]
+  },
+  {
+   "region": "中之島",
+   "town": "粕島",
+   "calendarIds": ["nakanoshima-1"]
+  },
+  {
+   "region": "中之島",
+   "town": "狐興野",
+   "calendarIds": ["nakanoshima-2"]
+  },
+  {
+   "region": "中之島",
+   "town": "幸南",
+   "calendarIds": ["nakanoshima-1"]
+  },
+  {
+   "region": "中之島",
+   "town": "興野",
+   "calendarIds": ["nakanoshima-2"]
+  },
+  {
+   "region": "中之島",
+   "town": "五百刈",
+   "calendarIds": ["nakanoshima-1"]
+  },
+  {
+   "region": "中之島",
+   "town": "下沼新田",
+   "calendarIds": ["nakanoshima-2"]
+  },
+  {
+   "region": "中之島",
+   "town": "島田",
+   "calendarIds": ["nakanoshima-2"]
+  },
+  {
+   "region": "中之島",
+   "town": "杉之森",
+   "calendarIds": ["nakanoshima-2"]
+  },
+  {
+   "region": "中之島",
+   "town": "関根",
+   "calendarIds": ["nakanoshima-2"]
+  },
+  {
+   "region": "中之島",
+   "town": "大保",
+   "calendarIds": ["nakanoshima-2"]
+  },
+  {
+   "region": "中之島",
+   "town": "高畑",
+   "calendarIds": ["nakanoshima-2"]
+  },
+  {
+   "region": "中之島",
+   "town": "中条第１・２",
+   "calendarIds": ["nakanoshima-2"]
+  },
+  {
+   "region": "中之島",
+   "town": "中条中",
+   "calendarIds": ["nakanoshima-2"]
+  },
+  {
+   "region": "中之島",
+   "town": "中条東",
+   "calendarIds": ["nakanoshima-2"]
+  },
+  {
+   "region": "中之島",
+   "town": "中条宮村",
+   "calendarIds": ["nakanoshima-2"]
+  },
+  {
+   "region": "中之島",
+   "town": "中条新田第１～３",
+   "calendarIds": ["nakanoshima-2"]
+  },
+  {
+   "region": "中之島",
+   "town": "坪根",
+   "calendarIds": ["nakanoshima-1"]
+  },
+  {
+   "region": "中之島",
+   "town": "鶴ヶ曽根",
+   "calendarIds": ["nakanoshima-1"]
+  },
+  {
+   "region": "中之島",
+   "town": "中興野第１～５",
+   "calendarIds": ["nakanoshima-1"]
+  },
+  {
+   "region": "中之島",
+   "town": "中西",
+   "calendarIds": ["nakanoshima-2"]
+  },
+  {
+   "region": "中之島",
+   "town": "中之島第１～５・７",
+   "calendarIds": ["nakanoshima-1"]
+  },
+  {
+   "region": "中之島",
+   "town": "中野東",
+   "calendarIds": ["nakanoshima-2"]
+  },
+  {
+   "region": "中之島",
+   "town": "中野中",
+   "calendarIds": ["nakanoshima-2"]
+  },
+  {
+   "region": "中之島",
+   "town": "中野西",
+   "calendarIds": ["nakanoshima-2"]
+  },
+  {
+   "region": "中之島",
+   "town": "長呂",
+   "calendarIds": ["nakanoshima-2"]
+  },
+  {
+   "region": "中之島",
+   "town": "並木新田",
+   "calendarIds": ["nakanoshima-2"]
+  },
+  {
+   "region": "中之島",
+   "town": "西高山新田",
+   "calendarIds": ["nakanoshima-2"]
+  },
+  {
+   "region": "中之島",
+   "town": "西野",
+   "calendarIds": ["nakanoshima-2"]
+  },
+  {
+   "region": "中之島",
+   "town": "西野新田",
+   "calendarIds": ["nakanoshima-2"]
+  },
+  {
+   "region": "中之島",
+   "town": "猫興野",
+   "calendarIds": ["nakanoshima-1"]
+  },
+  {
+   "region": "中之島",
+   "town": "野口",
+   "calendarIds": ["nakanoshima-1"]
+  },
+  {
+   "region": "中之島",
+   "town": "灰島新田",
+   "calendarIds": ["nakanoshima-1"]
+  },
+  {
+   "region": "中之島",
+   "town": "福原",
+   "calendarIds": ["nakanoshima-2"]
+  },
+  {
+   "region": "中之島",
+   "town": "藤山",
+   "calendarIds": ["nakanoshima-1"]
+  },
+  {
+   "region": "中之島",
+   "town": "品之木",
+   "calendarIds": ["nakanoshima-2"]
+  },
+  {
+   "region": "中之島",
+   "town": "末宝",
+   "calendarIds": ["nakanoshima-2"]
+  },
+  {
+   "region": "中之島",
+   "town": "真野代新田",
+   "calendarIds": ["nakanoshima-2"]
+  },
+  {
+   "region": "中之島",
+   "town": "真弓",
+   "calendarIds": ["nakanoshima-1"]
+  },
+  {
+   "region": "中之島",
+   "town": "みずほ",
+   "calendarIds": ["nakanoshima-1"]
+  },
+  {
+   "region": "中之島",
+   "town": "宮内",
+   "calendarIds": ["nakanoshima-2"]
+  },
+  {
+   "region": "中之島",
+   "town": "宮内下村",
+   "calendarIds": ["nakanoshima-2"]
+  },
+  {
+   "region": "中之島",
+   "town": "宮内丁",
+   "calendarIds": ["nakanoshima-2"]
+  },
+  {
+   "region": "中之島",
+   "town": "横野",
+   "calendarIds": ["nakanoshima-2"]
+  },
+  {
+   "region": "中之島",
+   "town": "横山",
+   "calendarIds": ["nakanoshima-2"]
+  },
+  {
+   "region": "中之島",
+   "town": "六所",
+   "calendarIds": ["nakanoshima-2"]
+  },
+  {
+   "region": "越路",
+   "town": "朝日",
+   "calendarIds": ["koshiji-2"]
+  },
+  {
+   "region": "越路",
+   "town": "飯島",
+   "calendarIds": ["koshiji-1"]
+  },
+  {
+   "region": "越路",
+   "town": "飯塚",
+   "calendarIds": ["koshiji-3"]
+  },
+  {
+   "region": "越路",
+   "town": "岩田",
+   "calendarIds": ["koshiji-3"]
+  },
+  {
+   "region": "越路",
+   "town": "岩野",
+   "calendarIds": ["koshiji-1"]
+  },
+  {
+   "region": "越路",
+   "town": "浦",
+   "calendarIds": ["koshiji-1"]
+  },
+  {
+   "region": "越路",
+   "town": "浦（３桁地番の一部）",
+   "calendarIds": ["koshiji-2"]
+  },
+  {
+   "region": "越路",
+   "town": "釜ヶ島",
+   "calendarIds": ["koshiji-1"]
+  },
+  {
+   "region": "越路",
+   "town": "神谷",
+   "calendarIds": ["koshiji-1"]
+  },
+  {
+   "region": "越路",
+   "town": "小坂",
+   "calendarIds": ["koshiji-3"]
+  },
+  {
+   "region": "越路",
+   "town": "越路中沢",
+   "calendarIds": ["koshiji-1"]
+  },
+  {
+   "region": "越路",
+   "town": "越路中島",
+   "calendarIds": ["koshiji-1"]
+  },
+  {
+   "region": "越路",
+   "town": "篠花",
+   "calendarIds": ["koshiji-1"]
+  },
+  {
+   "region": "越路",
+   "town": "沢下条",
+   "calendarIds": ["koshiji-3"]
+  },
+  {
+   "region": "越路",
+   "town": "十楽寺",
+   "calendarIds": ["koshiji-3"]
+  },
+  {
+   "region": "越路",
+   "town": "菅沼",
+   "calendarIds": ["koshiji-3"]
+  },
+  {
+   "region": "越路",
+   "town": "中央",
+   "calendarIds": ["koshiji-2"]
+  },
+  {
+   "region": "越路",
+   "town": "塚野山",
+   "calendarIds": ["koshiji-3"]
+  },
+  {
+   "region": "越路",
+   "town": "仲島",
+   "calendarIds": ["nagaoka-5"]
+  },
+  {
+   "region": "越路",
+   "town": "中島",
+   "calendarIds": ["koshiji-3"]
+  },
+  {
+   "region": "越路",
+   "town": "西谷",
+   "calendarIds": ["koshiji-3"]
+  },
+  {
+   "region": "越路",
+   "town": "西野",
+   "calendarIds": ["koshiji-1"]
+  },
+  {
+   "region": "越路",
+   "town": "白山１丁目",
+   "calendarIds": ["koshiji-2"]
+  },
+  {
+   "region": "越路",
+   "town": "白山２丁目",
+   "calendarIds": ["koshiji-2"]
+  },
+  {
+   "region": "越路",
+   "town": "白山３丁目",
+   "calendarIds": ["koshiji-2"]
+  },
+  {
+   "region": "越路",
+   "town": "白山４丁目",
+   "calendarIds": ["koshiji-2"]
+  },
+  {
+   "region": "越路",
+   "town": "白山５丁目",
+   "calendarIds": ["koshiji-2"]
+  },
+  {
+   "region": "越路",
+   "town": "白山６丁目",
+   "calendarIds": ["koshiji-2"]
+  },
+  {
+   "region": "越路",
+   "town": "白山緑ヶ丘１丁目",
+   "calendarIds": ["koshiji-2"]
+  },
+  {
+   "region": "越路",
+   "town": "白山緑ヶ丘２丁目",
+   "calendarIds": ["koshiji-2"]
+  },
+  {
+   "region": "越路",
+   "town": "東谷",
+   "calendarIds": ["koshiji-3"]
+  },
+  {
+   "region": "越路",
+   "town": "ビレッジハウス",
+   "calendarIds": ["koshiji-2"]
+  },
+  {
+   "region": "越路",
+   "town": "不動沢",
+   "calendarIds": ["koshiji-3"]
+  },
+  {
+   "region": "越路",
+   "town": "本条",
+   "calendarIds": ["koshiji-2"]
+  },
+  {
+   "region": "越路",
+   "town": "前田",
+   "calendarIds": ["koshiji-2"]
+  },
+  {
+   "region": "越路",
+   "town": "元町",
+   "calendarIds": ["koshiji-2"]
+  },
+  {
+   "region": "越路",
+   "town": "来迎寺",
+   "calendarIds": ["koshiji-2"]
+  },
+  {
+   "region": "三島",
+   "town": "瓜生",
+   "calendarIds": ["mishima"]
+  },
+  {
+   "region": "三島",
+   "town": "大野",
+   "calendarIds": ["mishima"]
+  },
+  {
+   "region": "三島",
+   "town": "上岩井",
+   "calendarIds": ["mishima"]
+  },
+  {
+   "region": "三島",
+   "town": "気比宮",
+   "calendarIds": ["mishima"]
+  },
+  {
+   "region": "三島",
+   "town": "逆谷",
+   "calendarIds": ["mishima"]
+  },
+  {
+   "region": "三島",
+   "town": "下河根川",
+   "calendarIds": ["mishima"]
+  },
+  {
+   "region": "三島",
+   "town": "中永",
+   "calendarIds": ["mishima"]
+  },
+  {
+   "region": "三島",
+   "town": "鳥越",
+   "calendarIds": ["mishima"]
+  },
+  {
+   "region": "三島",
+   "town": "七日市",
+   "calendarIds": ["mishima"]
+  },
+  {
+   "region": "三島",
+   "town": "藤川",
+   "calendarIds": ["mishima"]
+  },
+  {
+   "region": "三島",
+   "town": "三島上条",
+   "calendarIds": ["mishima"]
+  },
+  {
+   "region": "三島",
+   "town": "三島新保",
+   "calendarIds": ["mishima"]
+  },
+  {
+   "region": "三島",
+   "town": "三島中条",
+   "calendarIds": ["mishima"]
+  },
+  {
+   "region": "三島",
+   "town": "宮沢",
+   "calendarIds": ["mishima"]
+  },
+  {
+   "region": "三島",
+   "town": "吉崎",
+   "calendarIds": ["mishima"]
+  },
+  {
+   "region": "三島",
+   "town": "蓮花寺",
+   "calendarIds": ["mishima"]
+  },
+  {
+   "region": "三島",
+   "town": "脇野町",
+   "calendarIds": ["mishima"]
+  },
+  {
+   "region": "山古志",
+   "town": "池谷",
+   "calendarIds": ["yamakoshi"]
+  },
+  {
+   "region": "山古志",
+   "town": "大久保",
+   "calendarIds": ["yamakoshi"]
+  },
+  {
+   "region": "山古志",
+   "town": "梶金",
+   "calendarIds": ["yamakoshi"]
+  },
+  {
+   "region": "山古志",
+   "town": "桂谷",
+   "calendarIds": ["yamakoshi"]
+  },
+  {
+   "region": "山古志",
+   "town": "木篭",
+   "calendarIds": ["yamakoshi"]
+  },
+  {
+   "region": "山古志",
+   "town": "小松倉",
+   "calendarIds": ["yamakoshi"]
+  },
+  {
+   "region": "山古志",
+   "town": "菖蒲",
+   "calendarIds": ["yamakoshi"]
+  },
+  {
+   "region": "山古志",
+   "town": "竹沢",
+   "calendarIds": ["yamakoshi"]
+  },
+  {
+   "region": "山古志",
+   "town": "種苧原",
+   "calendarIds": ["yamakoshi"]
+  },
+  {
+   "region": "山古志",
+   "town": "楢木",
+   "calendarIds": ["yamakoshi"]
+  },
+  {
+   "region": "山古志",
+   "town": "間内平",
+   "calendarIds": ["yamakoshi"]
+  },
+  {
+   "region": "山古志",
+   "town": "虫亀",
+   "calendarIds": ["yamakoshi"]
+  },
+  {
+   "region": "山古志",
+   "town": "山中",
+   "calendarIds": ["yamakoshi"]
+  },
+  {
+   "region": "山古志",
+   "town": "油夫",
+   "calendarIds": ["yamakoshi"]
+  },
+  {
+   "region": "小国",
+   "town": "相野原",
+   "calendarIds": ["oguni"]
+  },
+  {
+   "region": "小国",
+   "town": "新町",
+   "calendarIds": ["oguni"]
+  },
+  {
+   "region": "小国",
+   "town": "上栗",
+   "calendarIds": ["oguni"]
+  },
+  {
+   "region": "小国",
+   "town": "大貝",
+   "calendarIds": ["oguni"]
+  },
+  {
+   "region": "小国",
+   "town": "小国沢",
+   "calendarIds": ["oguni"]
+  },
+  {
+   "region": "小国",
+   "town": "押切",
+   "calendarIds": ["oguni"]
+  },
+  {
+   "region": "小国",
+   "town": "金沢",
+   "calendarIds": ["oguni"]
+  },
+  {
+   "region": "小国",
+   "town": "上岩田",
+   "calendarIds": ["oguni"]
+  },
+  {
+   "region": "小国",
+   "town": "上村",
+   "calendarIds": ["oguni"]
+  },
+  {
+   "region": "小国",
+   "town": "上谷内",
+   "calendarIds": ["oguni"]
+  },
+  {
+   "region": "小国",
+   "town": "桐沢",
+   "calendarIds": ["oguni"]
+  },
+  {
+   "region": "小国",
+   "town": "小栗山",
+   "calendarIds": ["oguni"]
+  },
+  {
+   "region": "小国",
+   "town": "苔野島",
+   "calendarIds": ["oguni"]
+  },
+  {
+   "region": "小国",
+   "town": "鷺之島",
+   "calendarIds": ["oguni"]
+  },
+  {
+   "region": "小国",
+   "town": "猿橋",
+   "calendarIds": ["oguni"]
+  },
+  {
+   "region": "小国",
+   "town": "下村",
+   "calendarIds": ["oguni"]
+  },
+  {
+   "region": "小国",
+   "town": "諏訪井",
+   "calendarIds": ["oguni"]
+  },
+  {
+   "region": "小国",
+   "town": "武石",
+   "calendarIds": ["oguni"]
+  },
+  {
+   "region": "小国",
+   "town": "太郎丸",
+   "calendarIds": ["oguni"]
+  },
+  {
+   "region": "小国",
+   "town": "千谷沢",
+   "calendarIds": ["oguni"]
+  },
+  {
+   "region": "小国",
+   "town": "七日町",
+   "calendarIds": ["oguni"]
+  },
+  {
+   "region": "小国",
+   "town": "楢沢",
+   "calendarIds": ["oguni"]
+  },
+  {
+   "region": "小国",
+   "town": "二本柳",
+   "calendarIds": ["oguni"]
+  },
+  {
+   "region": "小国",
+   "town": "八王子",
+   "calendarIds": ["oguni"]
+  },
+  {
+   "region": "小国",
+   "town": "原",
+   "calendarIds": ["oguni"]
+  },
+  {
+   "region": "小国",
+   "town": "原小屋",
+   "calendarIds": ["oguni"]
+  },
+  {
+   "region": "小国",
+   "town": "ビレッジハウス小国",
+   "calendarIds": ["oguni"]
+  },
+  {
+   "region": "小国",
+   "town": "法坂",
+   "calendarIds": ["oguni"]
+  },
+  {
+   "region": "小国",
+   "town": "法末",
+   "calendarIds": ["oguni"]
+  },
+  {
+   "region": "小国",
+   "town": "三桶",
+   "calendarIds": ["oguni"]
+  },
+  {
+   "region": "小国",
+   "town": "箕輪",
+   "calendarIds": ["oguni"]
+  },
+  {
+   "region": "小国",
+   "town": "森光",
+   "calendarIds": ["oguni"]
+  },
+  {
+   "region": "和島",
+   "town": "阿弥陀瀬",
+   "calendarIds": ["washima-2"]
+  },
+  {
+   "region": "和島",
+   "town": "荒巻",
+   "calendarIds": ["washima-1"]
+  },
+  {
+   "region": "和島",
+   "town": "梅田",
+   "calendarIds": ["washima-2"]
+  },
+  {
+   "region": "和島",
+   "town": "駅前",
+   "calendarIds": ["washima-2"]
+  },
+  {
+   "region": "和島",
+   "town": "上小島谷",
+   "calendarIds": ["washima-2"]
+  },
+  {
+   "region": "和島",
+   "town": "上桐",
+   "calendarIds": ["washima-1"]
+  },
+  {
+   "region": "和島",
+   "town": "川端",
+   "calendarIds": ["washima-1"]
+  },
+  {
+   "region": "和島",
+   "town": "小谷",
+   "calendarIds": ["washima-1"]
+  },
+  {
+   "region": "和島",
+   "town": "三瀬ケ谷",
+   "calendarIds": ["washima-1"]
+  },
+  {
+   "region": "和島",
+   "town": "下小島谷",
+   "calendarIds": ["washima-2"]
+  },
+  {
+   "region": "和島",
+   "town": "下富岡",
+   "calendarIds": ["washima-1"]
+  },
+  {
+   "region": "和島",
+   "town": "下町上",
+   "calendarIds": ["washima-1"]
+  },
+  {
+   "region": "和島",
+   "town": "下町下",
+   "calendarIds": ["washima-1"]
+  },
+  {
+   "region": "和島",
+   "town": "城之丘",
+   "calendarIds": ["washima-2"]
+  },
+  {
+   "region": "和島",
+   "town": "新田",
+   "calendarIds": ["washima-1"]
+  },
+  {
+   "region": "和島",
+   "town": "中央",
+   "calendarIds": ["washima-1"]
+  },
+  {
+   "region": "和島",
+   "town": "寺町",
+   "calendarIds": ["washima-1"]
+  },
+  {
+   "region": "和島",
+   "town": "道城下",
+   "calendarIds": ["washima-1"]
+  },
+  {
+   "region": "和島",
+   "town": "中小島谷",
+   "calendarIds": ["washima-2"]
+  },
+  {
+   "region": "和島",
+   "town": "根小屋",
+   "calendarIds": ["washima-1"]
+  },
+  {
+   "region": "和島",
+   "town": "東保内",
+   "calendarIds": ["washima-2"]
+  },
+  {
+   "region": "和島",
+   "town": "日野浦",
+   "calendarIds": ["washima-2"]
+  },
+  {
+   "region": "和島",
+   "town": "法善町",
+   "calendarIds": ["washima-1"]
+  },
+  {
+   "region": "和島",
+   "town": "村田",
+   "calendarIds": ["washima-2"]
+  },
+  {
+   "region": "和島",
+   "town": "両高",
+   "calendarIds": ["washima-2"]
+  },
+  {
+   "region": "和島",
+   "town": "若野浦",
+   "calendarIds": ["washima-2"]
+  },
+  {
+   "region": "和島",
+   "town": "和島北野",
+   "calendarIds": ["washima-1"]
+  },
+  {
+   "region": "和島",
+   "town": "和島高畑",
+   "calendarIds": ["washima-2"]
+  },
+  {
+   "region": "和島",
+   "town": "和島中沢",
+   "calendarIds": ["washima-2"]
+  },
+  {
+   "region": "寺泊",
+   "town": "小豆曽根",
+   "calendarIds": ["teradomari-3"]
+  },
+  {
+   "region": "寺泊",
+   "town": "荒町",
+   "calendarIds": ["teradomari-1"]
+  },
+  {
+   "region": "寺泊",
+   "town": "荒谷",
+   "calendarIds": ["teradomari-1"]
+  },
+  {
+   "region": "寺泊",
+   "town": "池ノ尻",
+   "calendarIds": ["teradomari-1"]
+  },
+  {
+   "region": "寺泊",
+   "town": "磯町１",
+   "calendarIds": ["teradomari-1"]
+  },
+  {
+   "region": "寺泊",
+   "town": "磯町２",
+   "calendarIds": ["teradomari-1"]
+  },
+  {
+   "region": "寺泊",
+   "town": "磯町３",
+   "calendarIds": ["teradomari-1"]
+  },
+  {
+   "region": "寺泊",
+   "town": "市坂",
+   "calendarIds": ["teradomari-1"]
+  },
+  {
+   "region": "寺泊",
+   "town": "入軽井",
+   "calendarIds": ["teradomari-4"]
+  },
+  {
+   "region": "寺泊",
+   "town": "岩方",
+   "calendarIds": ["teradomari-4"]
+  },
+  {
+   "region": "寺泊",
+   "town": "上田町１",
+   "calendarIds": ["teradomari-1"]
+  },
+  {
+   "region": "寺泊",
+   "town": "上田町２",
+   "calendarIds": ["teradomari-1"]
+  },
+  {
+   "region": "寺泊",
+   "town": "上田町３",
+   "calendarIds": ["teradomari-1"]
+  },
+  {
+   "region": "寺泊",
+   "town": "上田町４",
+   "calendarIds": ["teradomari-1"]
+  },
+  {
+   "region": "寺泊",
+   "town": "内川",
+   "calendarIds": ["teradomari-1"]
+  },
+  {
+   "region": "寺泊",
+   "town": "円上寺",
+   "calendarIds": ["teradomari-3"]
+  },
+  {
+   "region": "寺泊",
+   "town": "大地",
+   "calendarIds": ["teradomari-3"]
+  },
+  {
+   "region": "寺泊",
+   "town": "大野積",
+   "calendarIds": ["teradomari-1"]
+  },
+  {
+   "region": "寺泊",
+   "town": "大町",
+   "calendarIds": ["teradomari-1"]
+  },
+  {
+   "region": "寺泊",
+   "town": "大和田",
+   "calendarIds": ["teradomari-2"]
+  },
+  {
+   "region": "寺泊",
+   "town": "小川町",
+   "calendarIds": ["teradomari-1"]
+  },
+  {
+   "region": "寺泊",
+   "town": "片町",
+   "calendarIds": ["teradomari-1"]
+  },
+  {
+   "region": "寺泊",
+   "town": "金沢",
+   "calendarIds": ["teradomari-1"]
+  },
+  {
+   "region": "寺泊",
+   "town": "金山",
+   "calendarIds": ["teradomari-1"]
+  },
+  {
+   "region": "寺泊",
+   "town": "上荒町",
+   "calendarIds": ["teradomari-1"]
+  },
+  {
+   "region": "寺泊",
+   "town": "川崎",
+   "calendarIds": ["teradomari-3"]
+  },
+  {
+   "region": "寺泊",
+   "town": "木島",
+   "calendarIds": ["teradomari-4"]
+  },
+  {
+   "region": "寺泊",
+   "town": "北曽根",
+   "calendarIds": ["teradomari-3"]
+  },
+  {
+   "region": "寺泊",
+   "town": "京ケ入",
+   "calendarIds": ["teradomari-3"]
+  },
+  {
+   "region": "寺泊",
+   "town": "蔵場町１",
+   "calendarIds": ["teradomari-1"]
+  },
+  {
+   "region": "寺泊",
+   "town": "蔵場町２",
+   "calendarIds": ["teradomari-1"]
+  },
+  {
+   "region": "寺泊",
+   "town": "郷本",
+   "calendarIds": ["teradomari-2"]
+  },
+  {
+   "region": "寺泊",
+   "town": "高屋",
+   "calendarIds": ["teradomari-1"]
+  },
+  {
+   "region": "寺泊",
+   "town": "五分一",
+   "calendarIds": ["teradomari-4"]
+  },
+  {
+   "region": "寺泊",
+   "town": "坂井町",
+   "calendarIds": ["teradomari-1"]
+  },
+  {
+   "region": "寺泊",
+   "town": "志戸橋",
+   "calendarIds": ["teradomari-2"]
+  },
+  {
+   "region": "寺泊",
+   "town": "下荒町",
+   "calendarIds": ["teradomari-1"]
+  },
+  {
+   "region": "寺泊",
+   "town": "下桐",
+   "calendarIds": ["teradomari-4"]
+  },
+  {
+   "region": "寺泊",
+   "town": "下桐（赤沢）",
+   "calendarIds": ["teradomari-3"]
+  },
+  {
+   "region": "寺泊",
+   "town": "下曽根",
+   "calendarIds": ["teradomari-3"]
+  },
+  {
+   "region": "寺泊",
+   "town": "白岩１",
+   "calendarIds": ["teradomari-1"]
+  },
+  {
+   "region": "寺泊",
+   "town": "白岩２",
+   "calendarIds": ["teradomari-1"]
+  },
+  {
+   "region": "寺泊",
+   "town": "白岩３",
+   "calendarIds": ["teradomari-1"]
+  },
+  {
+   "region": "寺泊",
+   "town": "新長",
+   "calendarIds": ["teradomari-3"]
+  },
+  {
+   "region": "寺泊",
+   "town": "新道",
+   "calendarIds": ["teradomari-1"]
+  },
+  {
+   "region": "寺泊",
+   "town": "高内",
+   "calendarIds": ["teradomari-4"]
+  },
+  {
+   "region": "寺泊",
+   "town": "田頭",
+   "calendarIds": ["teradomari-3"]
+  },
+  {
+   "region": "寺泊",
+   "town": "田頭（谷）",
+   "calendarIds": ["teradomari-2"]
+  },
+  {
+   "region": "寺泊",
+   "town": "竹森",
+   "calendarIds": ["teradomari-3"]
+  },
+  {
+   "region": "寺泊",
+   "town": "田尻",
+   "calendarIds": ["teradomari-4"]
+  },
+  {
+   "region": "寺泊",
+   "town": "茅ヶ原",
+   "calendarIds": ["teradomari-1"]
+  },
+  {
+   "region": "寺泊",
+   "town": "敦ヶ曽根",
+   "calendarIds": ["teradomari-4"]
+  },
+  {
+   "region": "寺泊",
+   "town": "敦ヶ曽根（北曽根側）",
+   "calendarIds": ["teradomari-3"]
+  },
+  {
+   "region": "寺泊",
+   "town": "当新田",
+   "calendarIds": ["teradomari-3"]
+  },
+  {
+   "region": "寺泊",
+   "town": "戸崎",
+   "calendarIds": ["teradomari-3"]
+  },
+  {
+   "region": "寺泊",
+   "town": "年友",
+   "calendarIds": ["teradomari-3"]
+  },
+  {
+   "region": "寺泊",
+   "town": "中曽根",
+   "calendarIds": ["teradomari-3"]
+  },
+  {
+   "region": "寺泊",
+   "town": "中浜",
+   "calendarIds": ["teradomari-1"]
+  },
+  {
+   "region": "寺泊",
+   "town": "夏戸",
+   "calendarIds": ["teradomari-3"]
+  },
+  {
+   "region": "寺泊",
+   "town": "硲田",
+   "calendarIds": ["teradomari-4"]
+  },
+  {
+   "region": "寺泊",
+   "town": "万善寺",
+   "calendarIds": ["teradomari-4"]
+  },
+  {
+   "region": "寺泊",
+   "town": "引岡",
+   "calendarIds": ["teradomari-3"]
+  },
+  {
+   "region": "寺泊",
+   "town": "蛇塚",
+   "calendarIds": ["teradomari-3"]
+  },
+  {
+   "region": "寺泊",
+   "town": "弁才天",
+   "calendarIds": ["teradomari-3"]
+  },
+  {
+   "region": "寺泊",
+   "town": "法崎",
+   "calendarIds": ["teradomari-3"]
+  },
+  {
+   "region": "寺泊",
+   "town": "町軽井",
+   "calendarIds": ["teradomari-4"]
+  },
+  {
+   "region": "寺泊",
+   "town": "松沢町１",
+   "calendarIds": ["teradomari-1"]
+  },
+  {
+   "region": "寺泊",
+   "town": "松沢町２",
+   "calendarIds": ["teradomari-1"]
+  },
+  {
+   "region": "寺泊",
+   "town": "松田",
+   "calendarIds": ["teradomari-2"]
+  },
+  {
+   "region": "寺泊",
+   "town": "港町",
+   "calendarIds": ["teradomari-1"]
+  },
+  {
+   "region": "寺泊",
+   "town": "港町公営住宅団地",
+   "calendarIds": ["teradomari-1"]
+  },
+  {
+   "region": "寺泊",
+   "town": "箕輪",
+   "calendarIds": ["teradomari-3"]
+  },
+  {
+   "region": "寺泊",
+   "town": "明ヶ谷",
+   "calendarIds": ["teradomari-2"]
+  },
+  {
+   "region": "寺泊",
+   "town": "求草",
+   "calendarIds": ["teradomari-4"]
+  },
+  {
+   "region": "寺泊",
+   "town": "本山",
+   "calendarIds": ["teradomari-3"]
+  },
+  {
+   "region": "寺泊",
+   "town": "矢田",
+   "calendarIds": ["teradomari-4"]
+  },
+  {
+   "region": "寺泊",
+   "town": "薮田",
+   "calendarIds": ["teradomari-1"]
+  },
+  {
+   "region": "寺泊",
+   "town": "山田",
+   "calendarIds": ["teradomari-2"]
+  },
+  {
+   "region": "寺泊",
+   "town": "吉",
+   "calendarIds": ["teradomari-3"]
+  },
+  {
+   "region": "寺泊",
+   "town": "鰐口",
+   "calendarIds": ["teradomari-3"]
+  },
+  {
+   "region": "栃尾",
+   "town": "赤谷",
+   "calendarIds": ["tochio-3"]
+  },
+  {
+   "region": "栃尾",
+   "town": "明戸",
+   "calendarIds": ["tochio-4"]
+  },
+  {
+   "region": "栃尾",
+   "town": "東町",
+   "calendarIds": ["tochio-3"]
+  },
+  {
+   "region": "栃尾",
+   "town": "天下島",
+   "calendarIds": ["tochio-3"]
+  },
+  {
+   "region": "栃尾",
+   "town": "天平",
+   "calendarIds": ["tochio-2"]
+  },
+  {
+   "region": "栃尾",
+   "town": "新山",
+   "calendarIds": ["tochio-1"]
+  },
+  {
+   "region": "栃尾",
+   "town": "一之貝",
+   "calendarIds": ["tochio-1"]
+  },
+  {
+   "region": "栃尾",
+   "town": "入塩川",
+   "calendarIds": ["tochio-2"]
+  },
+  {
+   "region": "栃尾",
+   "town": "上の原町",
+   "calendarIds": ["tochio-1"]
+  },
+  {
+   "region": "栃尾",
+   "town": "梅野俣",
+   "calendarIds": ["tochio-2"]
+  },
+  {
+   "region": "栃尾",
+   "town": "大川戸",
+   "calendarIds": ["tochio-3"]
+  },
+  {
+   "region": "栃尾",
+   "town": "大野原",
+   "calendarIds": ["tochio-2"]
+  },
+  {
+   "region": "栃尾",
+   "town": "沖布",
+   "calendarIds": ["tochio-2"]
+  },
+  {
+   "region": "栃尾",
+   "town": "金沢",
+   "calendarIds": ["tochio-2"]
+  },
+  {
+   "region": "栃尾",
+   "town": "金町",
+   "calendarIds": ["tochio-1"]
+  },
+  {
+   "region": "栃尾",
+   "town": "上樫出",
+   "calendarIds": ["tochio-4"]
+  },
+  {
+   "region": "栃尾",
+   "town": "上来伝",
+   "calendarIds": ["tochio-3"]
+  },
+  {
+   "region": "栃尾",
+   "town": "鴉ケ島",
+   "calendarIds": ["tochio-4"]
+  },
+  {
+   "region": "栃尾",
+   "town": "軽井沢",
+   "calendarIds": ["tochio-1"]
+  },
+  {
+   "region": "栃尾",
+   "town": "寒沢",
+   "calendarIds": ["tochio-3"]
+  },
+  {
+   "region": "栃尾",
+   "town": "北荷頃",
+   "calendarIds": ["tochio-1"]
+  },
+  {
+   "region": "栃尾",
+   "town": "木山沢",
+   "calendarIds": ["tochio-1"]
+  },
+  {
+   "region": "栃尾",
+   "town": "九川",
+   "calendarIds": ["tochio-2"]
+  },
+  {
+   "region": "栃尾",
+   "town": "熊袋",
+   "calendarIds": ["tochio-4"]
+  },
+  {
+   "region": "栃尾",
+   "town": "栗山沢",
+   "calendarIds": ["tochio-3"]
+  },
+  {
+   "region": "栃尾",
+   "town": "小貫",
+   "calendarIds": ["tochio-4"]
+  },
+  {
+   "region": "栃尾",
+   "town": "小向",
+   "calendarIds": ["tochio-3"]
+  },
+  {
+   "region": "栃尾",
+   "town": "栄町",
+   "calendarIds": ["tochio-4"]
+  },
+  {
+   "region": "栃尾",
+   "town": "塩新町",
+   "calendarIds": ["tochio-2"]
+  },
+  {
+   "region": "栃尾",
+   "town": "塩中",
+   "calendarIds": ["tochio-2"]
+  },
+  {
+   "region": "栃尾",
+   "town": "繁窪",
+   "calendarIds": ["tochio-1"]
+  },
+  {
+   "region": "栃尾",
+   "town": "下樫出",
+   "calendarIds": ["tochio-4"]
+  },
+  {
+   "region": "栃尾",
+   "town": "下塩",
+   "calendarIds": ["tochio-4"]
+  },
+  {
+   "region": "栃尾",
+   "town": "下来伝",
+   "calendarIds": ["tochio-3"]
+  },
+  {
+   "region": "栃尾",
+   "town": "新栄町",
+   "calendarIds": ["tochio-4"]
+  },
+  {
+   "region": "栃尾",
+   "town": "菅畑",
+   "calendarIds": ["tochio-3"]
+  },
+  {
+   "region": "栃尾",
+   "town": "大倉",
+   "calendarIds": ["tochio-2"]
+  },
+  {
+   "region": "栃尾",
+   "town": "平",
+   "calendarIds": ["tochio-2"]
+  },
+  {
+   "region": "栃尾",
+   "town": "滝之口",
+   "calendarIds": ["tochio-2"]
+  },
+  {
+   "region": "栃尾",
+   "town": "滝の下町",
+   "calendarIds": ["tochio-3"]
+  },
+  {
+   "region": "栃尾",
+   "town": "田之口",
+   "calendarIds": ["tochio-1"]
+  },
+  {
+   "region": "栃尾",
+   "town": "土ケ谷",
+   "calendarIds": ["tochio-4"]
+  },
+  {
+   "region": "栃尾",
+   "town": "栃尾旭町",
+   "calendarIds": ["tochio-3"]
+  },
+  {
+   "region": "栃尾",
+   "town": "栃尾新町",
+   "calendarIds": ["tochio-1"]
+  },
+  {
+   "region": "栃尾",
+   "town": "栃尾泉",
+   "calendarIds": ["tochio-3"]
+  },
+  {
+   "region": "栃尾",
+   "town": "栃尾岩野",
+   "calendarIds": ["tochio-4"]
+  },
+  {
+   "region": "栃尾",
+   "town": "栃尾大野町",
+   "calendarIds": ["tochio-1"]
+  },
+  {
+   "region": "栃尾",
+   "town": "栃尾大町",
+   "calendarIds": ["tochio-1"]
+  },
+  {
+   "region": "栃尾",
+   "town": "栃尾表町（岩神）",
+   "calendarIds": ["tochio-1"]
+  },
+  {
+   "region": "栃尾",
+   "town": "栃尾表町（三光）",
+   "calendarIds": ["tochio-1"]
+  },
+  {
+   "region": "栃尾",
+   "town": "栃尾島田",
+   "calendarIds": ["tochio-2"]
+  },
+  {
+   "region": "栃尾",
+   "town": "栃尾原町",
+   "calendarIds": ["tochio-2"]
+  },
+  {
+   "region": "栃尾",
+   "town": "栃尾本町",
+   "calendarIds": ["tochio-1"]
+  },
+  {
+   "region": "栃尾",
+   "town": "栃尾宮沢",
+   "calendarIds": ["tochio-3"]
+  },
+  {
+   "region": "栃尾",
+   "town": "栃尾山田町",
+   "calendarIds": ["tochio-4"]
+  },
+  {
+   "region": "栃尾",
+   "town": "栃倉",
+   "calendarIds": ["tochio-2"]
+  },
+  {
+   "region": "栃尾",
+   "town": "栃堀",
+   "calendarIds": ["tochio-3"]
+  },
+  {
+   "region": "栃尾",
+   "town": "中",
+   "calendarIds": ["tochio-1"]
+  },
+  {
+   "region": "栃尾",
+   "town": "仲子町",
+   "calendarIds": ["tochio-3"]
+  },
+  {
+   "region": "栃尾",
+   "town": "西中野俣",
+   "calendarIds": ["tochio-1"]
+  },
+  {
+   "region": "栃尾",
+   "town": "西野俣",
+   "calendarIds": ["tochio-1"]
+  },
+  {
+   "region": "栃尾",
+   "town": "楡原",
+   "calendarIds": ["tochio-4"]
+  },
+  {
+   "region": "栃尾",
+   "town": "半蔵金（田代を含む）",
+   "calendarIds": ["tochio-1"]
+  },
+  {
+   "region": "栃尾",
+   "town": "東が丘",
+   "calendarIds": ["tochio-2"]
+  },
+  {
+   "region": "栃尾",
+   "town": "人面",
+   "calendarIds": ["tochio-4"]
+  },
+  {
+   "region": "栃尾",
+   "town": "平中野俣",
+   "calendarIds": ["tochio-2"]
+  },
+  {
+   "region": "栃尾",
+   "town": "比礼",
+   "calendarIds": ["tochio-1"]
+  },
+  {
+   "region": "栃尾",
+   "town": "吹谷",
+   "calendarIds": ["tochio-3"]
+  },
+  {
+   "region": "栃尾",
+   "town": "二ツ郷屋",
+   "calendarIds": ["tochio-4"]
+  },
+  {
+   "region": "栃尾",
+   "town": "二日町",
+   "calendarIds": ["tochio-4"]
+  },
+  {
+   "region": "栃尾",
+   "town": "文納",
+   "calendarIds": ["tochio-4"]
+  },
+  {
+   "region": "栃尾",
+   "town": "本所",
+   "calendarIds": ["tochio-2"]
+  },
+  {
+   "region": "栃尾",
+   "town": "本津川",
+   "calendarIds": ["tochio-1"]
+  },
+  {
+   "region": "栃尾",
+   "town": "巻渕",
+   "calendarIds": ["tochio-2"]
+  },
+  {
+   "region": "栃尾",
+   "town": "松尾",
+   "calendarIds": ["tochio-3"]
+  },
+  {
+   "region": "栃尾",
+   "town": "水沢",
+   "calendarIds": ["tochio-4"]
+  },
+  {
+   "region": "栃尾",
+   "town": "葎谷",
+   "calendarIds": ["tochio-2"]
+  },
+  {
+   "region": "栃尾",
+   "town": "森上",
+   "calendarIds": ["tochio-1"]
+  },
+  {
+   "region": "栃尾",
+   "town": "谷内１丁目",
+   "calendarIds": ["tochio-3"]
+  },
+  {
+   "region": "栃尾",
+   "town": "谷内２丁目",
+   "calendarIds": ["tochio-3"]
+  },
+  {
+   "region": "栃尾",
+   "town": "山口",
+   "calendarIds": ["tochio-4"]
+  },
+  {
+   "region": "栃尾",
+   "town": "山屋",
+   "calendarIds": ["tochio-4"]
+  },
+  {
+   "region": "栃尾",
+   "town": "吉水（陶山を含む）",
+   "calendarIds": ["tochio-4"]
+  },
+  {
+   "region": "栃尾",
+   "town": "山葵谷",
+   "calendarIds": ["tochio-2"]
+  },
+  {
+   "region": "与板",
+   "town": "泉丁",
+   "calendarIds": ["yoita"]
+  },
+  {
+   "region": "与板",
+   "town": "稲荷町",
+   "calendarIds": ["yoita"]
+  },
+  {
+   "region": "与板",
+   "town": "岩方",
+   "calendarIds": ["yoita"]
+  },
+  {
+   "region": "与板",
+   "town": "江西二丁目",
+   "calendarIds": ["yoita"]
+  },
+  {
+   "region": "与板",
+   "town": "江西三丁目",
+   "calendarIds": ["yoita"]
+  },
+  {
+   "region": "与板",
+   "town": "江西四丁目",
+   "calendarIds": ["yoita"]
+  },
+  {
+   "region": "与板",
+   "town": "上町",
+   "calendarIds": ["yoita"]
+  },
+  {
+   "region": "与板",
+   "town": "北新町",
+   "calendarIds": ["yoita"]
+  },
+  {
+   "region": "与板",
+   "town": "蔵小路",
+   "calendarIds": ["yoita"]
+  },
+  {
+   "region": "与板",
+   "town": "倉谷",
+   "calendarIds": ["yoita"]
+  },
+  {
+   "region": "与板",
+   "town": "五軒町",
+   "calendarIds": ["yoita"]
+  },
+  {
+   "region": "与板",
+   "town": "下丁",
+   "calendarIds": ["yoita"]
+  },
+  {
+   "region": "与板",
+   "town": "下与板",
+   "calendarIds": ["yoita"]
+  },
+  {
+   "region": "与板",
+   "town": "下横丁",
+   "calendarIds": ["yoita"]
+  },
+  {
+   "region": "与板",
+   "town": "城山",
+   "calendarIds": ["yoita"]
+  },
+  {
+   "region": "与板",
+   "town": "水道町",
+   "calendarIds": ["yoita"]
+  },
+  {
+   "region": "与板",
+   "town": "蔦都",
+   "calendarIds": ["yoita"]
+  },
+  {
+   "region": "与板",
+   "town": "堤下",
+   "calendarIds": ["yoita"]
+  },
+  {
+   "region": "与板",
+   "town": "堂前中島町",
+   "calendarIds": ["yoita"]
+  },
+  {
+   "region": "与板",
+   "town": "中川岸",
+   "calendarIds": ["yoita"]
+  },
+  {
+   "region": "与板",
+   "town": "中田",
+   "calendarIds": ["yoita"]
+  },
+  {
+   "region": "与板",
+   "town": "長丁",
+   "calendarIds": ["yoita"]
+  },
+  {
+   "region": "与板",
+   "town": "中町",
+   "calendarIds": ["yoita"]
+  },
+  {
+   "region": "与板",
+   "town": "馬場丁",
+   "calendarIds": ["yoita"]
+  },
+  {
+   "region": "与板",
+   "town": "原",
+   "calendarIds": ["yoita"]
+  },
+  {
+   "region": "与板",
+   "town": "広野",
+   "calendarIds": ["yoita"]
+  },
+  {
+   "region": "与板",
+   "town": "船戸",
+   "calendarIds": ["yoita"]
+  },
+  {
+   "region": "与板",
+   "town": "槙原",
+   "calendarIds": ["yoita"]
+  },
+  {
+   "region": "与板",
+   "town": "馬越",
+   "calendarIds": ["yoita"]
+  },
+  {
+   "region": "与板",
+   "town": "南新町",
+   "calendarIds": ["yoita"]
+  },
+  {
+   "region": "与板",
+   "town": "南中",
+   "calendarIds": ["yoita"]
+  },
+  {
+   "region": "与板",
+   "town": "本与板",
+   "calendarIds": ["yoita"]
+  },
+  {
+   "region": "与板",
+   "town": "安永",
+   "calendarIds": ["yoita"]
+  },
+  {
+   "region": "与板",
+   "town": "柳之町",
+   "calendarIds": ["yoita"]
+  },
+  {
+   "region": "与板",
+   "town": "山沢",
+   "calendarIds": ["yoita"]
+  },
+  {
+   "region": "与板",
+   "town": "横町",
+   "calendarIds": ["yoita"]
+  },
+  {
+   "region": "与板",
+   "town": "吉津",
+   "calendarIds": ["yoita"]
+  },
+  {
+   "region": "川口",
+   "town": "相川１",
+   "calendarIds": ["kawaguchi-1"]
+  },
+  {
+   "region": "川口",
+   "town": "相川２",
+   "calendarIds": ["kawaguchi-1"]
+  },
+  {
+   "region": "川口",
+   "town": "相川３",
+   "calendarIds": ["kawaguchi-1"]
+  },
+  {
+   "region": "川口",
+   "town": "相川口",
+   "calendarIds": ["kawaguchi-2"]
+  },
+  {
+   "region": "川口",
+   "town": "新敷",
+   "calendarIds": ["kawaguchi-2"]
+  },
+  {
+   "region": "川口",
+   "town": "荒谷",
+   "calendarIds": ["kawaguchi-1"]
+  },
+  {
+   "region": "川口",
+   "town": "荒屋",
+   "calendarIds": ["kawaguchi-2"]
+  },
+  {
+   "region": "川口",
+   "town": "岩出原",
+   "calendarIds": ["kawaguchi-2"]
+  },
+  {
+   "region": "川口",
+   "town": "牛ヶ島",
+   "calendarIds": ["kawaguchi-1"]
+  },
+  {
+   "region": "川口",
+   "town": "牛ヶ島（鷲巣）",
+   "calendarIds": ["kawaguchi-2"]
+  },
+  {
+   "region": "川口",
+   "town": "大形",
+   "calendarIds": ["kawaguchi-2"]
+  },
+  {
+   "region": "川口",
+   "town": "大谷内",
+   "calendarIds": ["kawaguchi-2"]
+  },
+  {
+   "region": "川口",
+   "town": "貝ノ沢",
+   "calendarIds": ["kawaguchi-1"]
+  },
+  {
+   "region": "川口",
+   "town": "上河原",
+   "calendarIds": ["kawaguchi-1"]
+  },
+  {
+   "region": "川口",
+   "town": "川岸",
+   "calendarIds": ["kawaguchi-2"]
+  },
+  {
+   "region": "川口",
+   "town": "川口１",
+   "calendarIds": ["kawaguchi-1"]
+  },
+  {
+   "region": "川口",
+   "town": "川口２",
+   "calendarIds": ["kawaguchi-1"]
+  },
+  {
+   "region": "川口",
+   "town": "川口３",
+   "calendarIds": ["kawaguchi-1"]
+  },
+  {
+   "region": "川口",
+   "town": "川口４",
+   "calendarIds": ["kawaguchi-1"]
+  },
+  {
+   "region": "川口",
+   "town": "川口５",
+   "calendarIds": ["kawaguchi-1"]
+  },
+  {
+   "region": "川口",
+   "town": "川口６",
+   "calendarIds": ["kawaguchi-1"]
+  },
+  {
+   "region": "川口",
+   "town": "川口７",
+   "calendarIds": ["kawaguchi-1"]
+  },
+  {
+   "region": "川口",
+   "town": "木沢",
+   "calendarIds": ["kawaguchi-1"]
+  },
+  {
+   "region": "川口",
+   "town": "小和北",
+   "calendarIds": ["kawaguchi-2"]
+  },
+  {
+   "region": "川口",
+   "town": "西倉",
+   "calendarIds": ["kawaguchi-2"]
+  },
+  {
+   "region": "川口",
+   "town": "竹田",
+   "calendarIds": ["kawaguchi-1"]
+  },
+  {
+   "region": "川口",
+   "town": "田中",
+   "calendarIds": ["kawaguchi-2"]
+  },
+  {
+   "region": "川口",
+   "town": "峠",
+   "calendarIds": ["kawaguchi-1"]
+  },
+  {
+   "region": "川口",
+   "town": "長坂",
+   "calendarIds": ["kawaguchi-1"]
+  },
+  {
+   "region": "川口",
+   "town": "中新田",
+   "calendarIds": ["kawaguchi-2"]
+  },
+  {
+   "region": "川口",
+   "town": "中山",
+   "calendarIds": ["kawaguchi-1"]
+  },
+  {
+   "region": "川口",
+   "town": "西川口小高",
+   "calendarIds": ["kawaguchi-2"]
+  },
+  {
+   "region": "川口",
+   "town": "野田",
+   "calendarIds": ["kawaguchi-1"]
+  },
+  {
+   "region": "川口",
+   "town": "八郎場",
+   "calendarIds": ["kawaguchi-1"]
+  },
+  {
+   "region": "川口",
+   "town": "原新田",
+   "calendarIds": ["kawaguchi-2"]
+  },
+  {
+   "region": "川口",
+   "town": "陽向",
+   "calendarIds": ["kawaguchi-2"]
+  },
+  {
+   "region": "川口",
+   "town": "武道窪",
+   "calendarIds": ["kawaguchi-1"]
+  },
+  {
+   "region": "川口",
+   "town": "前原",
+   "calendarIds": ["kawaguchi-2"]
+  },
+  {
+   "region": "川口",
+   "town": "山の相川団地",
+   "calendarIds": ["kawaguchi-2"]
+  }
+ ]
+}
