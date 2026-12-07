@@ -37,3 +37,13 @@ export const GlobeIcon = () => (
     <circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" />
   </svg>
 );
+export const AddHomeIcon = () => (
+  <svg width="18" height="18" viewBox="0 0 24 24" stroke-width="1.8" {...base}>
+    <rect x="5" y="2" width="14" height="20" rx="2.5" /><path d="M12 8.5v7M8.5 12h7" />
+  </svg>
+);
+export const ShareIcon = () => (
+  <svg width="20" height="20" viewBox="0 0 24 24" stroke-width="1.8" {...base}>
+    <path d="M12 3v12M8 7l4-4 4 4" /><path d="M8 11H6a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-2" />
+  </svg>
+);

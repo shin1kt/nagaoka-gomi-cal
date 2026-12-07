@@ -30,6 +30,7 @@ npm run data:update                 # 市サイトから取得して public/data
 - GitHub Actions：`update-data.yml`（週 1 cron）が差分をコミットした後、`deploy.yml` を `gh workflow run` で起動する（`GITHUB_TOKEN` の push では他ワークフローが起動しないため）。
 - 形式変更（未知の品目列・未知の地域・HTML が返る等）は**エラーで停止**させ、壊れたデータを公開しない方針。
 - フロント（Vite + Preact）：`src/app.tsx` がハッシュ（`#/setup`, `#/export`）で 3 画面を切替。`src/lib/` に データ取得（`data.ts`、`document.baseURI` 相対で `data/` `ics/` を読む）・町名検索（`search.ts`）・位置情報（`geo.ts`、国土地理院逆ジオコーダ）・設定保存（`storage.ts`）。選択地域は localStorage に地区 ID で保存するため、**地区 ID（`nagaoka-1` 等）は変更しない**。
+- PWA：`public/manifest.webmanifest`・`public/sw.js`（常にネットワーク優先、失敗時のみキャッシュ。`.ics` と外部通信は対象外。本番ビルドのみ登録）。「ホーム画面に追加」は `src/lib/install.ts`（`beforeinstallprompt` は描画前の `initInstallPrompt()` で捕まえる）。sw.js のキャッシュ方式を変えるときは `CACHE` の版を上げる。
 - 多言語（ja / en）：画面の文言はすべて `src/i18n.ts` の辞書（`useI18n()` の `t`）から取る。ja に足したキーは en にも必須（型で強制）。品目の英語名は `categories.ts` の `en`、地域名の英語は `areaId.ts`。言語は 保存値 > ブラウザ言語 > 日本語。iCal は `public/ics/{id}.ics`（日本語）と `public/ics/en/{id}.ics`（英語）を生成。
 - `src/shared/` はフロントとスクリプトで共有：品目定義（CSV 列名・キー・短縮名・色）は `categories.ts`、地区名 → ID の正規化は `areaId.ts`、JSON の型は `types.ts`。
 

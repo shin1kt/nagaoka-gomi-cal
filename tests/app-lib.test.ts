@@ -85,3 +85,13 @@ describe('多言語', async () => {
     for (const c of CATEGORIES) expect(c.en.short.length).toBeLessThanOrEqual(8);
   });
 });
+
+describe('ホーム画面に追加', async () => {
+  const { isIos } = await import('../src/lib/install.ts');
+  it('iPhone / iPad（iPadOS は Mac を名乗る）を判定', () => {
+    expect(isIos('Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X)', 5)).toBe(true);
+    expect(isIos('Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)', 5)).toBe(true);
+    expect(isIos('Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)', 0)).toBe(false);
+    expect(isIos('Mozilla/5.0 (Linux; Android 14; Pixel 8)', 5)).toBe(false);
+  });
+});

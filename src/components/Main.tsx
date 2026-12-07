@@ -16,6 +16,7 @@ import type { Settings } from '../lib/storage.ts';
 import { Chip } from './Chip.tsx';
 import { CalendarIcon, GearIcon, PlusIcon } from './icons.tsx';
 import { LangSwitch } from './LangSwitch.tsx';
+import { InstallButton } from './InstallButton.tsx';
 
 /** 日付が変わったら再描画する（開きっぱなし対策） */
 function useToday(): string {
@@ -130,11 +131,12 @@ export function Main({ index, settings, onSelect, onSetup, onExport }: Props) {
         ))}
       </ul>
 
-      <div style={{ padding: '18px 16px 0' }}>
+      <div style={{ padding: '18px 16px 0', display: 'flex', flexDirection: 'column', gap: 10 }}>
         <button type="button" class="btn btn-plain" style={{ width: '100%' }} onClick={onExport}>
           <CalendarIcon />
           {t.addToCalendar}
         </button>
+        <InstallButton />
       </div>
 
       <footer class="footer">

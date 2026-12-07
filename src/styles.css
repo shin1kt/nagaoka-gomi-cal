@@ -127,3 +127,11 @@ a { color: var(--ink); }
 .lang-switch { height: 44px; padding: 0 10px; display: inline-flex; align-items: center; gap: 5px; border: 0; border-radius: 22px; background: none; color: var(--ink); font-size: 13px; font-weight: 700; cursor: pointer; white-space: nowrap; }
 .header-actions { display: flex; align-items: center; }
 html[lang='en'] .chip-small { font-size: 9px; letter-spacing: -0.02em; }
+
+/* ホーム画面に追加（iPhone 向け案内） */
+.sheet { width: min(100% - 32px, 420px); border: 0; border-radius: 16px; padding: 20px 18px 18px; color: var(--ink); }
+.sheet::backdrop { background: rgb(15 23 32 / 0.45); }
+.sheet h2 { margin: 0 0 12px; font-size: 17px; }
+.sheet ol { margin: 0 0 12px; padding-left: 1.4em; display: flex; flex-direction: column; gap: 10px; font-size: 14px; line-height: 1.6; }
+.share-mark { display: inline-flex; vertical-align: -5px; margin-right: 4px; color: #0a6dc7; }
+.sheet .note { margin-bottom: 14px; }
