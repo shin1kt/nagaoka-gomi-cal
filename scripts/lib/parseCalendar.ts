@@ -11,11 +11,8 @@ export interface ParsedCalendar {
   file: CalendarFile;
 }
 
-/** 年度（4月始まり）を返す */
-export function fiscalYearOf(isoDate: string): number {
-  const [y, m] = isoDate.split('-').map(Number);
-  return m >= 4 ? y : y - 1;
-}
+import { fiscalYearOf } from '../../src/shared/date.ts';
+export { fiscalYearOf };
 
 function toIsoDate(raw: string): string {
   const m = raw.trim().match(/^(\d{4})\/(\d{1,2})\/(\d{1,2})$/);

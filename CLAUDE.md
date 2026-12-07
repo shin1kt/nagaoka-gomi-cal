@@ -29,7 +29,8 @@ npm run data:update                 # 市サイトから取得して public/data
 - `scripts/update-data.ts`：市サイトから CSV を取得 → `public/data/index.json`・`public/data/{年度}/areas.json`・`public/data/{年度}/calendars/{地区ID}.json`、地区別 iCal（`public/ics/{地区ID}.ics`、全年度まとめ）を生成。解析処理は `scripts/lib/` に分離し、`tests/fixtures/` の実データでテストする。
 - GitHub Actions：`update-data.yml`（週 1 cron）が差分をコミットした後、`deploy.yml` を `gh workflow run` で起動する（`GITHUB_TOKEN` の push では他ワークフローが起動しないため）。
 - 形式変更（未知の品目列・未知の地域・HTML が返る等）は**エラーで停止**させ、壊れたデータを公開しない方針。
-- フロント（Vite + TypeScript）：生成済み JSON を fetch して表示。選択地域は localStorage に地区 ID で保存するため、**地区 ID（`nagaoka-1` 等）は変更しない**。
+- フロント（Vite + Preact）：`src/app.tsx` がハッシュ（`#/setup`, `#/export`）で 3 画面を切替。`src/lib/` に データ取得（`data.ts`、`document.baseURI` 相対で `data/` `ics/` を読む）・町名検索（`search.ts`）・位置情報（`geo.ts`、国土地理院逆ジオコーダ）・設定保存（`storage.ts`）。選択地域は localStorage に地区 ID で保存するため、**地区 ID（`nagaoka-1` 等）は変更しない**。
+- 郵便番号検索は `public/data/postal.json`（郵便番号 → 町名配列）があれば動く。現状は未生成で「準備中」表示。
 - `src/shared/` はフロントとスクリプトで共有：品目定義（CSV 列名・キー・短縮名・色）は `categories.ts`、地区名 → ID の正規化は `areaId.ts`、JSON の型は `types.ts`。
 
 ## オープンデータの落とし穴（調査済み）

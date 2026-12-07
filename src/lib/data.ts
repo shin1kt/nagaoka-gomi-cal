@@ -1,0 +1,43 @@
+import type { CategoryKey } from '../shared/categories.ts';
+import type { AreasFile, CalendarFile, DataIndex } from '../shared/types.ts';
+
+/** ビルドの base（./）に対する相対パスで静的データを読む */
+const url = (path: string) => new URL(path, document.baseURI).toString();
+
+const cache = new Map<string, Promise<unknown>>();
+
+function fetchJson<T>(path: string): Promise<T> {
+  if (!cache.has(path)) {
+    const p = fetch(url(path)).then((r) => {
+      if (!r.ok) throw new Error(`${r.status} ${path}`);
+      return r.json();
+    });
+    p.catch(() => cache.delete(path));
+    cache.set(path, p);
+  }
+  return cache.get(path) as Promise<T>;
+}
+
+export const loadIndex = () => fetchJson<DataIndex>('data/index.json');
+export const loadAreas = (fiscalYear: number) => fetchJson<AreasFile>(`data/${fiscalYear}/areas.json`);
+
+/** 郵便番号 → 町名。データが未整備の間は null */
+export async function loadPostal(): Promise<Record<string, string[]> | null> {
+  try {
+    return await fetchJson<Record<string, string[]>>('data/postal.json');
+  } catch {
+    return null;
+  }
+}
+
+export type Days = Record<string, CategoryKey[]>;
+
+/** 地区のカレンダーを全年度分まとめて読む（ある年度に存在しない地区は飛ばす） */
+export async function loadCalendarDays(id: string, fiscalYears: number[]): Promise<Days> {
+  const files = await Promise.all(
+    fiscalYears.map((y) => fetchJson<CalendarFile>(`data/${y}/calendars/${id}.json`).catch(() => null)),
+  );
+  return Object.assign({}, ...files.filter((f) => f).map((f) => f!.days));
+}
+
+export const icsUrl = (id: string) => url(`ics/${id}.ics`);
