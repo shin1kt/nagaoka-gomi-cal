@@ -27,11 +27,13 @@ jobs:
       - run: npm test
       - run: npm run data:update
       - name: 差分があればコミット
+        id: commit
         run: |
           if [ -z "$(git status --porcelain public)" ]; then
             echo "変更なし"
             exit 0
           fi
+          echo "changed=true" >> "$GITHUB_OUTPUT"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add public
@@ -39,7 +41,7 @@ jobs:
           git push
       # GITHUB_TOKEN による push では他のワークフローが起動しないため、ここでデプロイを呼ぶ
       - name: デプロイを起動
-        if: success()
+        if: steps.commit.outputs.changed == 'true'
         run: gh workflow run deploy.yml --ref main
         env:
           GH_TOKEN: ${{ github.token }}

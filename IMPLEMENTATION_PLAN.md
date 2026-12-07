@@ -188,7 +188,7 @@
 - [x] `.github/workflows/deploy.yml`：main への push で test → build → GitHub Pages デプロイ
 - [x] 取り込み失敗（形式変更など）時は Actions が失敗 → GitHub のメール通知で気づける。壊れたデータは公開しない
 - [x] Vite の `base` は相対パス `./` にしてリポジトリ名に依存しない形にした
-- [ ] リポジトリ設定で Pages の Source を「GitHub Actions」にする（ユーザー作業）
+- [x] Pages の Source を「GitHub Actions」に設定（公開 URL: https://shin1kt.github.io/nagaoka-gomi-cal/）
 
 ### Phase 6：仕上げ
 - [ ] 実機（iPhone/Android の小画面）確認、アクセシビリティ（色だけに頼らず文字も表示）
