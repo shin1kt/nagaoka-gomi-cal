@@ -93,6 +93,16 @@ describe('iCal 生成', () => {
     expect(ics).toContain('DTEND;VALUE=DATE:20260403');
     expect(ics).toContain('SUMMARY:不燃・びん缶');
   });
+  it('英語版', () => {
+    const en = buildIcs(
+      [{ id: 'nagaoka-1', name: '長岡地域-1', fiscalYear: 2026, days: { '2026-04-02': ['funen', 'bin'] } }],
+      '20261207T000000Z',
+      'en',
+    );
+    expect(en).toContain('X-WR-CALNAME:Garbage collection Nagaoka-1');
+    expect(en).toContain('SUMMARY:Non-burn / Cans');
+    expect(en).toContain('UID:nagaoka-1-20260402@nagaoka-gomi-cal-en');
+  });
   it('CRLF 改行・75 オクテット以内', () => {
     const lines = ics.split('\r\n');
     expect(lines.every((l) => new TextEncoder().encode(l).length <= 75)).toBe(true);

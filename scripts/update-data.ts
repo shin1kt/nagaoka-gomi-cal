@@ -91,8 +91,9 @@ async function main() {
   };
   await writeIfChanged(indexPath, json(index));
 
-  // iCal：地区ごとに全年度分をまとめる（年度切替をまたいで購読できるように）
-  if (changed || !existsSync(ICS_DIR)) {
+  // iCal：地区ごとに全年度分をまとめる（年度切替をまたいで購読できるように）。
+  // 生成処理の変更も反映するため毎回作り、内容が同じなら書き換えない
+  {
     const dtstamp = index.updatedAt.replace(/-/g, '') + 'T000000Z';
     for (const id of ids) {
       const files: CalendarFile[] = [];
@@ -100,7 +101,9 @@ async function main() {
         const f = path.join(DATA_DIR, String(y), 'calendars', `${id}.json`);
         if (existsSync(f)) files.push(JSON.parse(await readFile(f, 'utf8')));
       }
-      await writeIfChanged(path.join(ICS_DIR, `${id}.ics`), buildIcs(files.reverse(), dtstamp));
+      files.reverse();
+      await writeIfChanged(path.join(ICS_DIR, `${id}.ics`), buildIcs(files, dtstamp));
+      await writeIfChanged(path.join(ICS_DIR, 'en', `${id}.ics`), buildIcs(files, dtstamp, 'en'));
     }
   }
 

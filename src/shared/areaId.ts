@@ -41,3 +41,14 @@ export function calendarIdFromName(raw: string): string {
   if (!slug) throw new Error(`未知の地域です（REGION_SLUGS に追加してください）: ${raw}`);
   return number === null ? slug : `${slug}-${number}`;
 }
+
+/** 地区 ID → 英語表示名（例: nagaoka-5 → Nagaoka-5, mishima → Mishima） */
+export function calendarNameEn(id: string): string {
+  return id.charAt(0).toUpperCase() + id.slice(1);
+}
+
+/** 地域名 → 英語表示名（例: 長岡 → Nagaoka）。未知ならそのまま */
+export function regionNameEn(region: string): string {
+  const slug = REGION_SLUGS[region];
+  return slug ? calendarNameEn(slug) : region;
+}

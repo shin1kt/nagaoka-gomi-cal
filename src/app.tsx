@@ -1,13 +1,40 @@
-import { useEffect, useState } from 'preact/hooks';
+import { useEffect, useMemo, useState } from 'preact/hooks';
 import { Export } from './components/Export.tsx';
 import { Main } from './components/Main.tsx';
 import { Setup } from './components/Setup.tsx';
+import { I18nContext, MESSAGES, detectLang, saveLang, useI18n, type Lang } from './i18n.ts';
 import { loadIndex } from './lib/data.ts';
 import { loadSettings, saveSettings, selectionKey, type Settings } from './lib/storage.ts';
 import { useHashRoute } from './lib/useHashRoute.ts';
 import type { DataIndex } from './shared/types.ts';
 
 export function App() {
+  const [lang, setLangState] = useState<Lang>(() => detectLang());
+  const i18n = useMemo(
+    () => ({
+      lang,
+      t: MESSAGES[lang],
+      setLang: (l: Lang) => {
+        saveLang(l);
+        setLangState(l);
+      },
+    }),
+    [lang],
+  );
+  useEffect(() => {
+    document.documentElement.lang = lang;
+    document.title = MESSAGES[lang].appName;
+  }, [lang]);
+
+  return (
+    <I18nContext.Provider value={i18n}>
+      <Screens />
+    </I18nContext.Provider>
+  );
+}
+
+function Screens() {
+  const { t } = useI18n();
   const [settings, setSettings] = useState<Settings>(() => loadSettings());
   const [route, go] = useHashRoute();
   const [index, setIndex] = useState<DataIndex | null>(null);
@@ -26,7 +53,7 @@ export function App() {
     return (
       <div class="app">
         <p class="message" style={{ margin: 16 }}>
-          データを読み込めませんでした。通信状況を確認して再読み込みしてください。
+          {t.loadError}
         </p>
       </div>
     );

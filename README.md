@@ -2,11 +2,14 @@
 
 新潟県長岡市が公開している「地域別ごみ収集カレンダー」のオープンデータを、スマホで見やすく表示する Web アプリです。
 
+**▶ アプリを開く：<https://shin1kt.github.io/nagaoka-gomi-cal/>**
+
 - 郵便番号・住所・位置情報から地域を選択（複数地域はタブで切り替え）
 - 今日・明日の収集品目と、色分けした月カレンダーを表示
 - 地域ごとの iCal（.ics）を配信。Google カレンダー等に URL で登録すると自動で更新されます
+- 日本語・英語に対応（ブラウザの言語設定に合わせて表示、ヘッダで切替）
 
-> 現在開発中です。進捗は [IMPLEMENTATION_PLAN.md](./IMPLEMENTATION_PLAN.md) を参照してください。
+> 進捗は [IMPLEMENTATION_PLAN.md](./IMPLEMENTATION_PLAN.md) を参照してください。
 
 ## 構成
 

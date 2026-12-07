@@ -40,4 +40,5 @@ export async function loadCalendarDays(id: string, fiscalYears: number[]): Promi
   return Object.assign({}, ...files.filter((f) => f).map((f) => f!.days));
 }
 
-export const icsUrl = (id: string) => url(`ics/${id}.ics`);
+/** 購読用 iCal。英語版は ics/en/ 以下 */
+export const icsUrl = (id: string, lang: 'ja' | 'en' = 'ja') => url(lang === 'en' ? `ics/en/${id}.ics` : `ics/${id}.ics`);

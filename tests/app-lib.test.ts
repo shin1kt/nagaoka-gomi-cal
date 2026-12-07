@@ -71,3 +71,23 @@ describe('設定の保存', () => {
     expect(loadSettings(s).activeIndex).toBe(0);
   });
 });
+
+describe('多言語', async () => {
+  const { detectLang, MESSAGES } = await import('../src/i18n.ts');
+  const store = (v: string | null) => ({ getItem: () => v });
+  it('保存済みの選択を優先', () => expect(detectLang(store('en'), ['ja-JP'])).toBe('en'));
+  it('ブラウザが英語なら英語', () => expect(detectLang(store(null), ['en-US', 'ja'])).toBe('en'));
+  it('ブラウザが日本語なら日本語', () => expect(detectLang(store(null), ['ja-JP', 'en'])).toBe('ja'));
+  it('対応外の言語だけなら日本語', () => expect(detectLang(store(null), ['fr-FR', 'de'])).toBe('ja'));
+  it('言語情報がなければ日本語', () => expect(detectLang(null, [])).toBe('ja'));
+  it('英語の日付・月', () => {
+    expect(MESSAGES.en.formatDate('2026-12-07')).toBe('Mon, Dec 7');
+    expect(MESSAGES.en.monthTitle(2026, 12)).toBe('December 2026');
+    expect(MESSAGES.en.shortCalendarName('nagaoka-5')).toBe('Nagaoka-5');
+    expect(MESSAGES.en.regionName('寺泊')).toBe('Teradomari');
+  });
+  it('英語の短縮名はセルに収まる長さ', async () => {
+    const { CATEGORIES } = await import('../src/shared/categories.ts');
+    for (const c of CATEGORIES) expect(c.en.short.length).toBeLessThanOrEqual(8);
+  });
+});

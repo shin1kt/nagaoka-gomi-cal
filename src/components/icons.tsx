@@ -32,3 +32,8 @@ export const DownloadIcon = () => (
 export const CloseIcon = () => (
   <svg width="16" height="16" viewBox="0 0 24 24" stroke-width="2.2" {...base}><path d="M7 7l10 10M17 7L7 17" /></svg>
 );
+export const GlobeIcon = () => (
+  <svg width="18" height="18" viewBox="0 0 24 24" stroke-width="1.8" {...base}>
+    <circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" />
+  </svg>
+);

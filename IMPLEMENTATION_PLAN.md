@@ -190,6 +190,11 @@
 - [x] Vite の `base` は相対パス `./` にしてリポジトリ名に依存しない形にした
 - [x] Pages の Source を「GitHub Actions」に設定（公開 URL: https://shin1kt.github.io/nagaoka-gomi-cal/）
 
+### Phase 3.5：多言語対応（2026-12-07 追加）
+- [x] 日本語・英語の切替（ヘッダの切替ボタン。初期値はブラウザ言語、英語以外・不明なら日本語）
+- [x] 品目・地域名の英語表記、英語版 iCal（`ics/en/`）
+- 町内会名は市データに英語表記がないため日本語のまま
+
 ### Phase 6：仕上げ
 - [ ] 実機（iPhone/Android の小画面）確認、アクセシビリティ（色だけに頼らず文字も表示）
 - [ ] README に手動更新手順（`npm run data:update` → commit）を記載
