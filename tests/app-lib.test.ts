@@ -95,3 +95,14 @@ describe('ホーム画面に追加', async () => {
     expect(isIos('Mozilla/5.0 (Linux; Android 14; Pixel 8)', 5)).toBe(false);
   });
 });
+
+describe('読みでの検索（実データ）', () => {
+  const names = (q: string) => searchTowns(areas.towns, q).map((t) => t.town);
+  it('j で城内町が出る', () => expect(names('j')).toContain('城内町１'));
+  it('じょ・jo・jou でも出る', () => {
+    for (const q of ['じょ', 'jo', 'jou', 'ジョウナイ', 'jonai']) expect(names(q)).toContain('城内町１');
+  });
+  it('合併地域の町名（寺泊の岩方）', () => expect(names('iwakata').length).toBeGreaterThan(0));
+  it('漢字の入力では読み検索しない', () => expect(names('城内')).toEqual(['城内町１', '城内町２・３']));
+  it('読みの先頭が違うものは出ない', () => expect(names('jonai')).not.toContain('青木町'));
+});

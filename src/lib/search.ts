@@ -1,4 +1,5 @@
 import type { TownEntry } from '../shared/types.ts';
+import { isPhoneticQuery, looseKey } from './romaji.ts';
 
 const KANJI_NUM: Record<string, number> = { 一: 1, 二: 2, 三: 3, 四: 4, 五: 5, 六: 6, 七: 7, 八: 8, 九: 9, 十: 10 };
 
@@ -39,11 +40,21 @@ export interface TownHit {
 /**
  * 町内会を検索する。
  * - 入力が町内会名を含む（住所をそのまま入れた）場合もヒットさせる
- * - 町名が完全一致 > 前方一致 > 部分一致 の順
+ * - 漢字を含まない入力は読み（ローマ字・かな）の前方一致でも探す
+ * - 町名が完全一致 > 前方一致・読みの前方一致 > 部分一致 の順（同順位は読み順）
  */
+const keyCache = new Map<string, string>();
+const readingKey = (kana: string) => {
+  let k = keyCache.get(kana);
+  if (k === undefined) keyCache.set(kana, (k = looseKey(kana)));
+  return k;
+};
+
 export function searchTowns(towns: TownEntry[], query: string, limit = 60): TownEntry[] {
   const q = normalizeName(query);
   if (!q) return [];
+  // 漢字を含まない入力は読み（ローマ字・かな）でも探す。例: j / じょ → 城内町
+  const phonetic = isPhoneticQuery(query) ? looseKey(query) : '';
   const hits: TownHit[] = [];
   for (const t of towns) {
     const name = normalizeName(t.town);
@@ -54,10 +65,14 @@ export function searchTowns(towns: TownEntry[], query: string, limit = 60): Town
     else if (base.length >= 2 && q.includes(base)) score = 2;
     else if (name.includes(q)) score = 1;
     else if (normalizeName(t.region) === q) score = 1;
+    if (phonetic && t.kana && readingKey(t.kana).startsWith(phonetic)) score = Math.max(score, 3);
     if (score) hits.push({ town: t, score });
   }
   return hits
-    .sort((a, b) => b.score - a.score || a.town.town.localeCompare(b.town.town, 'ja'))
+    .sort(
+      (a, b) =>
+        b.score - a.score || (a.town.kana ?? a.town.town).localeCompare(b.town.kana ?? b.town.town, 'ja'),
+    )
     .slice(0, limit)
     .map((h) => h.town);
 }

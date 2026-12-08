@@ -4,7 +4,7 @@
 
 **▶ アプリを開く：<https://shin1kt.github.io/nagaoka-gomi-cal/>**
 
-- 町名・地域の一覧・現在地から地域を選択（複数地域はタブで切り替え）
+- 町名（漢字・かな・ローマ字の頭文字。例：「j」「じょ」で城内町）・地域の一覧・現在地から地域を選択（複数地域はタブで切り替え）
 - 今日・明日の収集品目と、色分けした月カレンダーを表示
 - 地域ごとの iCal（.ics）を配信。Google カレンダー等に URL で登録すると自動で更新されます
 - 日本語・英語に対応（ブラウザの言語設定に合わせて表示、ヘッダで切替）
@@ -42,6 +42,11 @@ Actions タブの「データ更新」を手動実行するか、ローカルで
   <https://www.city.nagaoka.niigata.jp/shisei/cate10/kankyo/19.html>
 
 `public/data/`・`public/ics/`・`tests/fixtures/` のデータは上記を元にしています。
+
+町内会名の読み（検索用）には以下を加工して利用しています。一部は形態素解析辞書による推定です。
+
+- デジタル庁「アドレス・ベース・レジストリ」町字マスター（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)）
+  <https://dataset.address-br.digital.go.jp/>（[code4fukui/address-japan](https://github.com/code4fukui/address-japan) による CSV 版を `data-src/` に保存）
 収集日の正確な情報は長岡市の公式情報をご確認ください。
 
 ## ライセンス

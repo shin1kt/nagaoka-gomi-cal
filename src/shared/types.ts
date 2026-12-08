@@ -24,6 +24,8 @@ export interface TownEntry {
   /** 町内会名（例: 青葉台１～５） */
   town: string;
   calendarIds: string[];
+  /** 読み（ひらがな、検索用）。町字マスター由来を優先し、無ければ辞書で補完。付かない場合は省略 */
+  kana?: string;
 }
 
 /** public/data/{fiscalYear}/areas.json */

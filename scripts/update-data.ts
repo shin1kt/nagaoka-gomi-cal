@@ -10,6 +10,7 @@ import path from 'node:path';
 import { buildIcs } from './lib/ics.ts';
 import { parseCalendarCsv, type ParsedCalendar } from './lib/parseCalendar.ts';
 import { parseTownsCsv } from './lib/parseTowns.ts';
+import { attachReadings, indexAbr, loadTokenizer } from './lib/readings.ts';
 import { SOURCE_PAGE_URL, extractCsvLinks } from './lib/source.ts';
 import type { AreasFile, CalendarFile, DataIndex } from '../src/shared/types.ts';
 
@@ -56,8 +57,16 @@ async function main() {
   const ids = new Set(parsed.map((p) => p.meta.id));
   if (ids.size !== parsed.length) throw new Error('地区 ID が重複しています');
 
-  const towns = parseTownsCsv(await fetchBytes(links.townsCsvUrl), ids);
-  console.log(`年度: ${fiscalYear} / 町内会: ${towns.length} 件`);
+  const parsedTowns = parseTownsCsv(await fetchBytes(links.townsCsvUrl), ids);
+  console.log(`年度: ${fiscalYear} / 町内会: ${parsedTowns.length} 件`);
+
+  // 検索用の読み（町字マスターのスナップショット + 辞書）
+  const abr = indexAbr(await readFile(path.join(ROOT, 'data-src/abr-town-152021.csv'), 'utf8'));
+  const readings = attachReadings(parsedTowns, abr, await loadTokenizer());
+  const towns = readings.towns;
+  console.log(
+    `読み: 町字マスター ${readings.fromAbr} 件 / 辞書 ${readings.fromDictionary} 件 / なし ${readings.none} 件`,
+  );
 
   let changed = false;
   const yearDir = path.join(DATA_DIR, String(fiscalYear));

@@ -32,6 +32,7 @@ npm run data:update                 # 市サイトから取得して public/data
 - フロント（Vite + Preact）：`src/app.tsx` がハッシュ（`#/setup`, `#/export`）で 3 画面を切替。`src/lib/` に データ取得（`data.ts`、`document.baseURI` 相対で `data/` `ics/` を読む）・町名検索（`search.ts`）・位置情報（`geo.ts`、国土地理院逆ジオコーダ）・設定保存（`storage.ts`）。選択地域は localStorage に地区 ID で保存するため、**地区 ID（`nagaoka-1` 等）は変更しない**。
 - PWA：`public/manifest.webmanifest`・`public/sw.js`（常にネットワーク優先、失敗時のみキャッシュ。`.ics` と外部通信は対象外。本番ビルドのみ登録）。「ホーム画面に追加」は `src/lib/install.ts`（`beforeinstallprompt` は描画前の `initInstallPrompt()` で捕まえる）。sw.js のキャッシュ方式を変えるときは `CACHE` の版を上げる。
 - 多言語（ja / en）：画面の文言はすべて `src/i18n.ts` の辞書（`useI18n()` の `t`）から取る。ja に足したキーは en にも必須（型で強制）。品目の英語名は `categories.ts` の `en`、地域名の英語は `areaId.ts`。言語は 保存値 > ブラウザ言語 > 日本語。iCal は `public/ics/{id}.ics`（日本語）と `public/ics/en/{id}.ics`（英語）を生成。
+- 町名の読み検索：`update-data.ts` が町内会ごとに `kana`（ひらがな）を付けて `areas.json` に出力（`scripts/lib/readings.ts`）。読みは `data-src/abr-town-152021.csv`（デジタル庁 町字マスターのスナップショット）を優先し、無いものは kuromoji の辞書で補完（誤読ありうる）。フロントは `src/lib/romaji.ts` の `looseKey()` でローマ字・かなの表記ゆれを吸収して前方一致。漢字を含む入力は従来の名前検索のみ。
 - `src/shared/` はフロントとスクリプトで共有：品目定義（CSV 列名・キー・短縮名・色）は `categories.ts`、地区名 → ID の正規化は `areaId.ts`、JSON の型は `types.ts`。
 
 ## オープンデータの落とし穴（調査済み）
