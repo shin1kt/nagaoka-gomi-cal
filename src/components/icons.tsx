@@ -47,3 +47,8 @@ export const ShareIcon = () => (
     <path d="M12 3v12M8 7l4-4 4 4" /><path d="M8 11H6a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-2" />
   </svg>
 );
+export const AlertIcon = () => (
+  <svg width="18" height="18" viewBox="0 0 24 24" stroke-width="2" {...base} class="skip-icon">
+    <path d="M12 3 2 20h20L12 3z" /><path d="M12 10v4" /><path d="M12 17.5v.01" />
+  </svg>
+);

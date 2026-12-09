@@ -5,6 +5,8 @@ import { buildIcs } from '../scripts/lib/ics.ts';
 import { fiscalYearOf, parseCalendarCsv } from '../scripts/lib/parseCalendar.ts';
 import { parseTownsCsv } from '../scripts/lib/parseTowns.ts';
 import { extractCsvLinks } from '../scripts/lib/source.ts';
+import { detectSkips } from '../scripts/lib/skips.ts';
+import { addDays } from '../src/shared/date.ts';
 
 const fixture = (name: string) => readFileSync(new URL(`./fixtures/${name}`, import.meta.url));
 
@@ -43,6 +45,39 @@ describe('カレンダー CSV', () => {
   it('年度判定', () => {
     expect(fiscalYearOf('2027-03-31')).toBe(2026);
     expect(fiscalYearOf('2027-04-01')).toBe(2027);
+  });
+});
+
+describe('いつもなら収集日なのに休みの日', () => {
+  const { file, unresolvedSkips } = parseCalendarCsv(fixture('19-01u.csv').toString('utf8'));
+
+  it('第5週のびん缶', () => {
+    expect(file.skipped?.['2026-07-30']).toEqual([{ k: 'bin', reason: 'fifth' }]);
+  });
+  it('年末年始（第5週と重なる日も年末年始とする）', () => {
+    expect(file.skipped?.['2026-12-31']).toEqual([{ k: 'bin', reason: 'newYear' }]);
+    expect(file.skipped?.['2027-01-01']).toEqual([{ k: 'namagomi', reason: 'newYear' }]);
+  });
+  it('休止期間は最初の週だけ載せる', () => {
+    expect(file.skipped?.['2027-01-05']).toEqual([{ k: 'edaha', reason: 'season', until: '2027-02' }]);
+    expect(file.skipped?.['2027-01-12']).toBeUndefined();
+    expect(file.skipped?.['2027-01-14']).toEqual([{ k: 'furugi', reason: 'season', until: '2027-03' }]);
+  });
+  it('祝日はふだんどおり収集するので載せない', () => {
+    expect(file.skipped?.['2026-04-29']).toBeUndefined();
+    expect(Object.keys(file.skipped ?? {})).toHaveLength(7);
+  });
+  it('すべての品目でルールを割り出せる', () => expect(unresolvedSkips).toEqual([]));
+
+  // 2026-04-01（水）から 1 年分
+  const dates = Array.from({ length: 365 }, (_, i) => addDays('2026-04-01', i));
+  it('理由に当たらない単発の休みは理由なし', () => {
+    const days = Object.fromEntries(dates.filter((d) => d.endsWith('-01') || d.endsWith('-15')).map((d) => [d, ['moyasu' as const]]));
+    // 毎週水曜の燃やすごみ。5/13（第2水）だけ休み
+    const wed = Object.fromEntries(dates.filter((d, i) => i % 7 === 0 && d !== '2026-05-13').map((d) => [d, ['moyasu' as const]]));
+    expect(detectSkips(dates, wed).skipped).toEqual({ '2026-05-13': [{ k: 'moyasu' }] });
+    // 毎月 1 日・15 日のような曜日によらない収集はルールにできない
+    expect(detectSkips(dates, days)).toEqual({ skipped: {}, unresolved: ['moyasu'] });
   });
 });
 

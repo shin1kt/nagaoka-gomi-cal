@@ -77,6 +77,10 @@ async function main() {
   };
   changed = (await writeIfChanged(path.join(yearDir, 'areas.json'), json(areas))) || changed;
   for (const p of parsed) {
+    if (p.unresolvedSkips.length > 0) {
+      // 収集方式が変わった可能性。注意書きを出さないだけなので停止はしない
+      console.warn(`⚠️ ${p.meta.name}: 休みの判定ルールを割り出せない品目 ${p.unresolvedSkips.join(', ')}（注意書きは出しません）`);
+    }
     changed = (await writeIfChanged(path.join(yearDir, 'calendars', `${p.meta.id}.json`), json(p.file))) || changed;
   }
 

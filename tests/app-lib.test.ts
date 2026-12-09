@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { addDays, fiscalYearOf, formatShort, monthGrid, shiftMonth } from '../src/shared/date.ts';
 import { baseName, normalizeName, searchTowns } from '../src/lib/search.ts';
 import { loadSettings, saveSettings } from '../src/lib/storage.ts';
+import { groupSkips } from '../src/lib/skipNotes.ts';
 import type { AreasFile } from '../src/shared/types.ts';
 
 const areas: AreasFile = JSON.parse(readFileSync(new URL('../public/data/2026/areas.json', import.meta.url), 'utf8'));
@@ -105,4 +106,25 @@ describe('読みでの検索（実データ）', () => {
   it('合併地域の町名（寺泊の岩方）', () => expect(names('iwakata').length).toBeGreaterThan(0));
   it('漢字の入力では読み検索しない', () => expect(names('城内')).toEqual(['城内町１', '城内町２・３']));
   it('読みの先頭が違うものは出ない', () => expect(names('jonai')).not.toContain('青木町'));
+});
+
+describe('休みの注意書き', () => {
+  it('理由と休止の終わりが同じ品目をまとめる', () => {
+    expect(
+      groupSkips([
+        { k: 'bin', reason: 'newYear' },
+        { k: 'funen', reason: 'newYear' },
+        { k: 'edaha', reason: 'season', until: '2027-02' },
+        { k: 'moyasu' },
+      ]),
+    ).toEqual([
+      { keys: ['bin', 'funen'], reason: 'newYear', untilMonth: undefined },
+      { keys: ['edaha'], reason: 'winter', untilMonth: 2 },
+      { keys: ['moyasu'], reason: undefined, untilMonth: undefined },
+    ]);
+  });
+  it('冬以外に終わる休止は「休止期間」', () => {
+    expect(groupSkips([{ k: 'edaha', reason: 'season', until: '2026-08' }])[0].reason).toBe('season');
+  });
+  it('データが無ければ何も出さない', () => expect(groupSkips(undefined)).toEqual([]));
 });

@@ -11,10 +11,12 @@ import {
   type YearMonth,
 } from '../shared/date.ts';
 import type { DataIndex } from '../shared/types.ts';
-import { loadAreas, loadCalendarDays, type Days } from '../lib/data.ts';
+import { loadAreas, loadCalendarDays, type CalendarData, type Days } from '../lib/data.ts';
+import { groupSkips } from '../lib/skipNotes.ts';
+import type { SkipEntry } from '../shared/types.ts';
 import type { Settings } from '../lib/storage.ts';
 import { Chip } from './Chip.tsx';
-import { CalendarIcon, GearIcon, PlusIcon } from './icons.tsx';
+import { AlertIcon, CalendarIcon, GearIcon, PlusIcon } from './icons.tsx';
 import { LangSwitch } from './LangSwitch.tsx';
 import { InstallButton } from './InstallButton.tsx';
 
@@ -46,20 +48,21 @@ export function Main({ index, settings, onSelect, onSetup, onExport }: Props) {
   const today = useToday();
   const { selections, activeIndex } = settings;
   const active = selections[activeIndex] ?? selections[0];
-  const [daysById, setDaysById] = useState<Record<string, Days>>({});
+  const [dataById, setDataById] = useState<Record<string, CalendarData>>({});
   const [loadError, setLoadError] = useState(false);
   const covered = (iso: string) => index.fiscalYears.includes(fiscalYearOf(iso));
 
   useEffect(() => {
-    if (daysById[active.calendarId]) return;
+    if (dataById[active.calendarId]) return;
     setLoadError(false);
     loadCalendarDays(active.calendarId, index.fiscalYears).then(
-      (d) => setDaysById((m) => ({ ...m, [active.calendarId]: d })),
+      (d) => setDataById((m) => ({ ...m, [active.calendarId]: d })),
       () => setLoadError(true),
     );
   }, [active.calendarId]);
 
-  const days = daysById[active.calendarId];
+  const days = dataById[active.calendarId]?.days;
+  const skipped = dataById[active.calendarId]?.skipped;
   const [calendarNames, setCalendarNames] = useState<Record<string, string>>({});
   useEffect(() => {
     loadAreas(index.fiscalYears[0]).then(
@@ -112,10 +115,10 @@ export function Main({ index, settings, onSelect, onSetup, onExport }: Props) {
           </p>
         ) : (
           <>
-            <TodayCard date={today} days={days} covered={covered(today)} />
+            <TodayCard date={today} days={days} skips={skipped?.[today]} covered={covered(today)} />
             <section class="next" aria-label={t.nextDays}>
-              <DayCard label={t.tomorrow} date={addDays(today, 1)} days={days} covered={covered(addDays(today, 1))} />
-              <DayCard label={t.dayAfter} date={addDays(today, 2)} days={days} covered={covered(addDays(today, 2))} />
+              <DayCard label={t.tomorrow} date={addDays(today, 1)} days={days} skips={skipped?.[addDays(today, 1)]} covered={covered(addDays(today, 1))} />
+              <DayCard label={t.dayAfter} date={addDays(today, 2)} days={days} skips={skipped?.[addDays(today, 2)]} covered={covered(addDays(today, 2))} />
             </section>
             <MonthCalendar key={active.calendarId} today={today} days={days} index={index} covered={covered} />
           </>
@@ -152,7 +155,7 @@ export function Main({ index, settings, onSelect, onSetup, onExport }: Props) {
   );
 }
 
-function TodayCard({ date, days, covered }: { date: string; days?: Days; covered: boolean }) {
+function TodayCard({ date, days, skips, covered }: { date: string; days?: Days; skips?: SkipEntry[]; covered: boolean }) {
   const { t } = useI18n();
   const items = days?.[date] ?? [];
   return (
@@ -182,11 +185,24 @@ function TodayCard({ date, days, covered }: { date: string; days?: Days; covered
           </p>
         </>
       )}
+      {days && covered && <SkipNotes skips={skips} size="big" />}
     </section>
   );
 }
 
-function DayCard({ label, date, days, covered }: { label: string; date: string; days?: Days; covered: boolean }) {
+function DayCard({
+  label,
+  date,
+  days,
+  skips,
+  covered,
+}: {
+  label: string;
+  date: string;
+  days?: Days;
+  skips?: SkipEntry[];
+  covered: boolean;
+}) {
   const { t } = useI18n();
   const items = days?.[date] ?? [];
   return (
@@ -206,7 +222,35 @@ function DayCard({ label, date, days, covered }: { label: string; date: string; 
           ))}
         </div>
       )}
+      {days && covered && <SkipNotes skips={skips} size="small" />}
     </section>
+  );
+}
+
+/** いつもなら収集日なのに休みの品目の注意書き。今日は品目の正式名、明日・明後日は短縮名で短く出す */
+function SkipNotes({ skips, size }: { skips?: SkipEntry[]; size: 'big' | 'small' }) {
+  const { t } = useI18n();
+  return (
+    <>
+      {groupSkips(skips).map((n) => {
+        const reason = n.reason && t.skipReason[n.reason];
+        if (size === 'small') {
+          const labels = n.keys.map((k) => t.categoryShort(k)).join(t.listSep);
+          return (
+            <p key={n.keys.join()} class="skip-note-small">
+              {n.untilMonth ? t.skipShortUntil(labels, n.untilMonth) : t.skipShort(labels, reason)}
+            </p>
+          );
+        }
+        const labels = n.keys.map((k) => t.categoryLabel(k)).join(t.listSep);
+        return (
+          <p key={n.keys.join()} class="skip-note">
+            <AlertIcon />
+            <span>{n.untilMonth ? t.skipUntil(labels, n.untilMonth, reason!) : t.skipToday(labels, reason)}</span>
+          </p>
+        );
+      })}
+    </>
   );
 }
 

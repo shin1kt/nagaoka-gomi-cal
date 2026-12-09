@@ -9,9 +9,12 @@ const MARK = '○';
 export interface ParsedCalendar {
   meta: CalendarMeta;
   file: CalendarFile;
+  /** 収集日はあるが、休みの判定ルールを割り出せなかった品目 */
+  unresolvedSkips: CategoryKey[];
 }
 
 import { fiscalYearOf } from '../../src/shared/date.ts';
+import { detectSkips } from './skips.ts';
 export { fiscalYearOf };
 
 function toIsoDate(raw: string): string {
@@ -39,11 +42,13 @@ export function parseCalendarCsv(text: string): ParsedCalendar {
   const id = calendarIdFromName(name);
   const days: Record<string, CategoryKey[]> = {};
   const fiscalYears = new Set<number>();
+  const dates: string[] = [];
 
   for (const row of body) {
     if (row[0].trim() !== name) throw new Error(`1 ファイルに複数の地区が含まれています: ${name}, ${row[0]}`);
     const date = toIsoDate(row[1]);
     fiscalYears.add(fiscalYearOf(date));
+    dates.push(date);
     const items = categoryKeys.filter((_, i) => {
       const v = row[FIXED_COLUMNS.length + i].trim();
       if (v !== '' && v !== MARK) throw new Error(`${date}: 想定外の値「${v}」`);
@@ -53,9 +58,12 @@ export function parseCalendarCsv(text: string): ParsedCalendar {
   }
   if (fiscalYears.size !== 1) throw new Error(`${name}: 複数年度のデータが含まれています: ${[...fiscalYears].join(',')}`);
   const fiscalYear = [...fiscalYears][0];
+  dates.sort();
+  const { skipped, unresolved } = detectSkips(dates, days);
 
   return {
     meta: { id, name, region: parseCalendarName(name).region },
-    file: { id, name, fiscalYear, days },
+    file: { id, name, fiscalYear, days, skipped },
+    unresolvedSkips: unresolved,
   };
 }

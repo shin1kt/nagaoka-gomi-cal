@@ -42,4 +42,17 @@ export interface CalendarFile {
   fiscalYear: number;
   /** YYYY-MM-DD → 収集品目（収集のない日は含めない） */
   days: Record<string, CategoryKey[]>;
+  /**
+   * いつもなら収集日なのに休みの日 → 品目（scripts/lib/skips.ts が収集日から割り出す）。
+   * 休止期間（season）は休止に入った最初の週だけ載せる。古いデータには無いことがある
+   */
+  skipped?: Record<string, SkipEntry[]>;
+}
+
+export interface SkipEntry {
+  k: CategoryKey;
+  /** fifth: 第5週 / newYear: 年末年始 / season: 休止期間。無ければ理由不明 */
+  reason?: 'fifth' | 'newYear' | 'season';
+  /** season のとき、休止が続く最後の月（YYYY-MM） */
+  until?: string;
 }

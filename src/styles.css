@@ -9,6 +9,8 @@
   --sun: #c62828;
   --sat: #1565c0;
   --today: #fff7e0;
+  --warn-bg: #fff4d6;
+  --warn-fg: #5c4500;
   color-scheme: light;
 }
 * { box-sizing: border-box; }
@@ -65,6 +67,10 @@ a { color: var(--ink); }
 .next .chips { gap: 5px; }
 .none-big { margin: 4px 0 0; font-size: 18px; font-weight: 700; color: var(--muted); }
 .none { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+/* いつもなら収集日なのに休みの日の注意書き（チップと区別できる淡い黄色の帯） */
+.skip-note { display: flex; gap: 8px; align-items: flex-start; margin: 0; padding: 10px 12px; border-radius: 10px; background: var(--warn-bg); color: var(--warn-fg); font-size: 14px; line-height: 1.5; }
+.skip-icon { flex: 0 0 auto; margin-top: 1px; }
+.skip-note-small { margin: 0; padding: 6px 8px; border-radius: 8px; background: var(--warn-bg); color: var(--warn-fg); font-size: 12px; line-height: 1.45; }
 
 /* カレンダー */
 .calendar { margin: 14px 16px 0; padding: 8px 6px 10px; }

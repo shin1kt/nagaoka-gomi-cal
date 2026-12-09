@@ -259,5 +259,55 @@
   "2027-03-29": ["namagomi"],
   "2027-03-30": ["pura"],
   "2027-03-31": ["moyasu"]
+ },
+ "skipped": {
+  "2026-04-30": [
+   {
+    "k": "bin",
+    "reason": "fifth"
+   }
+  ],
+  "2026-07-30": [
+   {
+    "k": "bin",
+    "reason": "fifth"
+   }
+  ],
+  "2026-10-29": [
+   {
+    "k": "bin",
+    "reason": "fifth"
+   }
+  ],
+  "2026-12-31": [
+   {
+    "k": "bin",
+    "reason": "newYear"
+   }
+  ],
+  "2027-01-01": [
+   {
+    "k": "namagomi",
+    "reason": "newYear"
+   },
+   {
+    "k": "funen",
+    "reason": "newYear"
+   }
+  ],
+  "2027-01-11": [
+   {
+    "k": "edaha",
+    "reason": "season",
+    "until": "2027-02"
+   }
+  ],
+  "2027-01-14": [
+   {
+    "k": "furugi",
+    "reason": "season",
+    "until": "2027-03"
+   }
+  ]
  }
 }
